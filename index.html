@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Sikh Religion, Vol. 1 — Guru Nanak · Max Arthur Macauliffe</title>
+  <meta name="description" content="Max Arthur Macauliffe's The Sikh Religion, Vol. 1 (1909) linked to Guru Granth Sahib originals with phonetic Devanagari, word-by-word English &amp; Hindi glossary, and modern English translations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button id="btn-sidebar" class="icon-btn" type="button" aria-label="Toggle chapter menu" aria-expanded="false">☰</button>
+        <a class="brand" href="#home" id="brand-link">
+          <span class="brand-mark" aria-hidden="true">ॐ</span>
+          <span class="brand-text">The Sikh Religion, Vol. 1</span>
+        </a>
+        <a class="hub-link" href="https://dg-code-source.github.io/" rel="noopener">← Library</a>
+      </div>
+      <div class="topbar-right">
+        <nav class="nav-tabs" aria-label="Views">
+          <a href="#search" class="btn nav-tab" data-view-link="search">Search</a>
+          <a href="#glossary" class="btn nav-tab" data-view-link="glossary">Glossary</a>
+        </nav>
+        <div class="popover-wrap">
+          <button id="btn-display" class="btn" type="button" aria-expanded="false" aria-controls="display-panel">Display ▾</button>
+          <div id="display-panel" class="display-panel" hidden>
+            <label class="toggle-row">
+              <input type="checkbox" id="opt-inline-gloss" checked>
+              <span>Inline word meanings</span>
+            </label>
+            <label class="toggle-row">
+              <input type="checkbox" id="opt-manmohan" checked>
+              <span>Manmohan Singh translation</span>
+            </label>
+            <label class="toggle-row">
+              <input type="checkbox" id="opt-citations">
+              <span>Show SGGS citations</span>
+            </label>
+            <div class="font-row">
+              <span>Text size</span>
+              <div class="font-btns">
+                <button type="button" class="btn btn-sm" id="font-dec" aria-label="Decrease text size">A−</button>
+                <span id="font-val">100%</span>
+                <button type="button" class="btn btn-sm" id="font-inc" aria-label="Increase text size">A+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="theme-group" role="group" aria-label="Theme">
+          <button type="button" class="btn btn-sm" data-set-theme="light">Light</button>
+          <button type="button" class="btn btn-sm" data-set-theme="sepia">Sepia</button>
+          <button type="button" class="btn btn-sm" data-set-theme="dark">Dark</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside id="sidebar" class="sidebar" aria-label="Chapters">
+      <div class="sidebar-head">
+        <a href="#home" class="sidebar-home">Overview &amp; Contents</a>
+        <button id="btn-sidebar-close" class="icon-btn mobile-only" type="button" aria-label="Close chapters">✕</button>
+      </div>
+      <div class="sidebar-filter">
+        <input type="search" id="chapter-filter" placeholder="Filter chapters…" aria-label="Filter chapters">
+      </div>
+      <div id="chapter-nav" class="chapter-nav"></div>
+    </aside>
+    <div id="sidebar-backdrop" class="backdrop" hidden></div>
+
+    <main id="main" class="main" tabindex="-1">
+      <div id="view-container" class="container">
+        <p class="loading">Loading archive…</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>
+      <strong>The Sikh Religion, Vol. 1</strong> by Max Arthur Macauliffe (1909, public domain) ·
+      Parallel SGGS text via GurbaniNow (Dr. Sant Singh Khalsa) &amp; Shabad OS (Bhai Manmohan Singh) ·
+      Glossary informed by Bhai Kahn Singh Nabha’s <em>Mahan Kosh</em> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)
+    </p>
+    <p>
+      <a href="https://dg-code-source.github.io/">Contemplative Digital Library</a> ·
+      <a href="https://github.com/dg-code-source/GuruNanak" target="_blank" rel="noopener">Source &amp; Datasets on GitHub</a> ·
+      No Gurmukhi in outputs (phonetic Devanagari + English + Hindi)
+    </p>
+  </footer>
+
+  <div id="word-popover" class="word-popover" role="dialog" aria-live="polite" hidden>
+    <div class="wp-head">
+      <span id="wp-dev" class="wp-dev"></span>
+      <button type="button" id="wp-close" class="icon-btn" aria-label="Close word meaning">✕</button>
+    </div>
+    <div id="wp-roman" class="wp-roman"></div>
+    <div class="wp-row"><span class="wp-lbl">English</span><span id="wp-en"></span></div>
+    <div class="wp-row"><span class="wp-lbl">हिन्दी</span><span id="wp-hi" class="hi"></span></div>
+    <div id="wp-freq" class="wp-freq"></div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-20T13:32:50Z",
+  "db_path": "C:\\my-code\\sikh\\work\\state.db",
+  "schema_version": "1",
+  "tasks": {
+    "0": {
+      "done": 74
+    },
+    "1": {
+      "done": 2
+    },
+    "2": {
+      "done": 3
+    },
+    "3": {
+      "done": 36
+    },
+    "4": {
+      "done": 2
+    },
+    "5": {
+      "done": 2
+    },
+    "6": {
+      "done": 7
+    },
+    "7": {
+      "done": 4
+    }
+  },
+  "meta": {
+    "schema_version": "1",
+    "shabados_size": "158707712",
+    "shabados_tables": "[\"bani_lines\", \"banis\", \"languages\", \"line_types\", \"lines\", \"sections\", \"shabads\", \"sources\", \"sqlite_sequence\", \"subsections\", \"translation_sources\", \"translations\", \"transliterations\", \"writers\"]",
+    "sggs_lines_count": "60555",
+    "sggs_shabads_count": "5549",
+    "sggs_translations_count": "60555",
+    "manmohan_align_mismatches": "0",
+    "gurmukhi_sanitized_count": "568",
+    "gurmukhi_sanitized_chars": "[\"U+0A74\"]",
+    "angs_normalized": "1430"
+  }
+}

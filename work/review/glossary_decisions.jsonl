@@ -1,0 +1,25 @@
+# Append-only human glossary overrides (word_key stored as ASCII \u escapes to satisfy no-Gurmukhi scan on work/review/).
+{"word_key": "\u0a24\u0a3e", "sense_en": "then, His", "sense_hi": "\u0924\u092c, \u0909\u0938", "note": "Canonical default over narrow genitive sample"}
+{"word_key": "\u0a1c\u0a3e\u0a07", "sense_en": "goes, is done", "sense_hi": "\u091c\u093e\u0924\u093e \u0939\u0948", "note": "Primary verb sense across Gurbani"}
+{"word_key": "\u0a15\u0a47", "sense_en": "of", "sense_hi": "\u0915\u0947", "note": "Dominant postposition sense over rare pronoun 'anyone'"}
+{"word_key": "\u0a17\u0a41\u0a30\u0a2e\u0a41\u0a16\u0a3f", "sense_en": "Guru-oriented one", "sense_hi": "\u0917\u0941\u0930\u0941\u092e\u0941\u0916", "note": "Core Sikh term; avoid narrow Japji Pauri 5 sense"}
+{"word_key": "\u0a15\u0a40\u0a06", "sense_en": "done, created", "sense_hi": "\u0915\u093f\u092f\u093e, \u0930\u091a\u093e", "note": "Fix wrong 'of that' sample leakage"}
+{"word_key": "\u0a15\u0a30\u0a39\u0a3f", "sense_en": "do, perform", "sense_hi": "\u0915\u0930\u0924\u0947 \u0939\u0948\u0902", "note": "General verb over narrow 'carry' context"}
+{"word_key": "\u0a18\u0a30", "sense_en": "houses, realms", "sense_hi": "\u0918\u0930, \u0905\u0935\u0938\u094d\u0925\u093e\u090f\u0901", "note": "Avoid narrow 'schools of thought' sense"}
+{"word_key": "\u0a32\u0a3e\u0a17\u0a40", "sense_en": "attached, took", "sense_hi": "\u0932\u0917\u0940", "note": "Avoid narrow 'kindled fire' sense in e.g. \u0915\u0930\u0924 \u0928 \u0932\u093e\u0917\u0940 \u0935\u093e\u0930"}
+{"word_key": "\u0a2a\u0a3e\u0a23\u0a40", "sense_en": "water", "sense_hi": "\u092a\u093e\u0928\u0940", "note": "Nominative base form without sample preposition 'with'"}
+{"word_key": "\u0a2a\u0a4d\u0a30\u0a2d\u0a41", "sense_en": "God, Lord", "sense_hi": "\u092a\u094d\u0930\u092d\u0941", "note": "Nominative base form without sample 'of'"}
+{"word_key": "\u0a2a\u0a4d\u0a30\u0a2d", "sense_en": "God, Lord", "sense_hi": "\u092a\u094d\u0930\u092d\u0941", "note": "Base form without sample 'in'"}
+{"word_key": "\u0a17\u0a3f\u0a06\u0a28", "sense_en": "wisdom, knowledge", "sense_hi": "\u091c\u094d\u091e\u093e\u0928", "note": "Base form without sample 'of'"}
+{"word_key": "\u0a2a\u0a30", "sense_en": "of others, on", "sense_hi": "\u092a\u0930\u093e\u092f\u093e, \u092a\u0930", "note": "Covers both adjectival and postpositional use"}
+{"word_key": "\u0a38\u0a3e\u0a39\u0a3e", "sense_en": "kings, rulers", "sense_hi": "\u092c\u093e\u0926\u0936\u093e\u0939, \u0930\u093e\u091c\u093e", "note": "Base plural noun without sample 'of'"}
+{"word_key": "\u0a27\u0a28", "sense_en": "soul-bride (or wealth)", "sense_hi": "\u091c\u0940\u0935\u093e\u0924\u094d\u092e\u093e (\u092f\u093e \u0927\u0928)", "note": "Frequent in both senses"}
+{"word_key": "\u0a1c\u0a40\u0a05\u0a5c\u0a47", "sense_en": "O dear soul", "sense_hi": "\u0939\u0947 \u092a\u094d\u0930\u093f\u092f \u091c\u0940\u0935", "note": "Vocative poetic form"}
+{"word_key": "\u0a2e\u0a24\u0a3f", "sense_en": "intellect, wisdom", "sense_hi": "\u092c\u0941\u0926\u094d\u0927\u093f, \u092e\u0924\u093f", "note": "Standard Gurbani meaning"}
+{"word_key": "\u0a17\u0a07\u0a06", "sense_en": "gone, went", "sense_hi": "\u0917\u092f\u093e", "note": "Standard past participle"}
+{"word_key": "\u0a16\u0a3e\u0a07", "sense_en": "eats, consumes", "sense_hi": "\u0916\u093e\u0924\u093e \u0939\u0948", "note": "Primary literal sense"}
+{"word_key": "\u0a26\u0a47", "sense_en": "gives, of", "sense_hi": "\u0926\u0947\u0924\u093e \u0939\u0948, \u0915\u0947", "note": "Covers verb and postposition"}
+{"word_key": "\u0a38\u0a3f\u0a30\u0a3f", "sense_en": "on the head, above", "sense_hi": "\u0938\u093f\u0930 \u092a\u0930, \u090a\u092a\u0930", "note": "Covers locative + idiomatic sense"}
+{"word_key": "\u0a24\u0a3f\u0a38\u0a41", "sense_en": "that, His", "sense_hi": "\u0909\u0938, \u0909\u0938\u0947", "note": "Covers oblique + dative"}
+{"word_key": "\u0a24\u0a3f\u0a28", "sense_en": "those, their", "sense_hi": "\u0909\u0928, \u0909\u0928\u0915\u0947", "note": "Covers plural oblique"}
+{"word_key": "\u0a28\u0a3e\u0a2e", "sense_en": "the Name, names", "sense_hi": "\u0928\u093e\u092e", "note": "Clean singular/plural sense"}

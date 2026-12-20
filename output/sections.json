@@ -1,0 +1,493 @@
+{
+  "generated_at": "2026-12-20T05:30:17Z",
+  "sections": [
+    {
+      "section": "front_matter",
+      "chapter": "front",
+      "start_line": 1,
+      "end_line": 1448,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "front_matter",
+      "chapter": "toc",
+      "start_line": 1449,
+      "end_line": 1536,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "intro",
+      "chapter": "header",
+      "start_line": 1537,
+      "end_line": 1539,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "intro",
+      "chapter": "ch01",
+      "start_line": 1540,
+      "end_line": 2079,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "intro",
+      "chapter": "ch02",
+      "start_line": 2080,
+      "end_line": 2332,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "intro",
+      "chapter": "ch03",
+      "start_line": 2333,
+      "end_line": 2474,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "intro",
+      "chapter": "ch04",
+      "start_line": 2475,
+      "end_line": 2847,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "intro",
+      "chapter": "ch05",
+      "start_line": 2848,
+      "end_line": 3116,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "intro",
+      "chapter": "ch06",
+      "start_line": 3117,
+      "end_line": 3272,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "intro",
+      "chapter": "ch07",
+      "start_line": 3273,
+      "end_line": 4036,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "life",
+      "chapter": "header",
+      "start_line": 4037,
+      "end_line": 4038,
+      "start_page": null,
+      "end_page": null
+    },
+    {
+      "section": "life",
+      "chapter": "ch01",
+      "start_line": 4039,
+      "end_line": 4951,
+      "start_page": 2,
+      "end_page": 15
+    },
+    {
+      "section": "life",
+      "chapter": "ch02",
+      "start_line": 4952,
+      "end_line": 5789,
+      "start_page": 15,
+      "end_page": 29
+    },
+    {
+      "section": "life",
+      "chapter": "ch03",
+      "start_line": 5790,
+      "end_line": 6576,
+      "start_page": 29,
+      "end_page": 43
+    },
+    {
+      "section": "life",
+      "chapter": "ch04",
+      "start_line": 6577,
+      "end_line": 7451,
+      "start_page": 43,
+      "end_page": 57
+    },
+    {
+      "section": "life",
+      "chapter": "ch05",
+      "start_line": 7452,
+      "end_line": 8302,
+      "start_page": 57,
+      "end_page": 73
+    },
+    {
+      "section": "life",
+      "chapter": "ch06",
+      "start_line": 8303,
+      "end_line": 9034,
+      "start_page": 73,
+      "end_page": 84
+    },
+    {
+      "section": "life",
+      "chapter": "ch07",
+      "start_line": 9035,
+      "end_line": 9688,
+      "start_page": 84,
+      "end_page": 95
+    },
+    {
+      "section": "life",
+      "chapter": "ch08",
+      "start_line": 9689,
+      "end_line": 10071,
+      "start_page": 95,
+      "end_page": 100
+    },
+    {
+      "section": "life",
+      "chapter": "ch09",
+      "start_line": 10072,
+      "end_line": 11342,
+      "start_page": 100,
+      "end_page": 122
+    },
+    {
+      "section": "life",
+      "chapter": "ch10",
+      "start_line": 11343,
+      "end_line": 11782,
+      "start_page": 122,
+      "end_page": 129
+    },
+    {
+      "section": "life",
+      "chapter": "ch11",
+      "start_line": 11783,
+      "end_line": 12812,
+      "start_page": 129,
+      "end_page": 147
+    },
+    {
+      "section": "life",
+      "chapter": "ch12",
+      "start_line": 12813,
+      "end_line": 13245,
+      "start_page": 147,
+      "end_page": 154
+    },
+    {
+      "section": "life",
+      "chapter": "ch13",
+      "start_line": 13246,
+      "end_line": 13760,
+      "start_page": 154,
+      "end_page": 163
+    },
+    {
+      "section": "life",
+      "chapter": "ch14",
+      "start_line": 13761,
+      "end_line": 14308,
+      "start_page": 163,
+      "end_page": 171
+    },
+    {
+      "section": "life",
+      "chapter": "ch15",
+      "start_line": 14309,
+      "end_line": 14918,
+      "start_page": 171,
+      "end_page": 179
+    },
+    {
+      "section": "life",
+      "chapter": "ch16",
+      "start_line": 14919,
+      "end_line": 15213,
+      "start_page": 179,
+      "end_page": 187
+    },
+    {
+      "section": "life",
+      "chapter": "ch17",
+      "start_line": 15214,
+      "end_line": 15612,
+      "start_page": 187,
+      "end_page": 194
+    },
+    {
+      "section": "japji",
+      "chapter": "main",
+      "start_line": 15613,
+      "end_line": 17214,
+      "start_page": 194,
+      "end_page": 217
+    },
+    {
+      "section": "asa_ki_war",
+      "chapter": "main",
+      "start_line": 17215,
+      "end_line": 19261,
+      "start_page": 217,
+      "end_page": 324
+    },
+    {
+      "section": "rahiras",
+      "chapter": "main",
+      "start_line": 19262,
+      "end_line": 19746,
+      "start_page": 249,
+      "end_page": 257
+    },
+    {
+      "section": "sohila",
+      "chapter": "main",
+      "start_line": 19747,
+      "end_line": 19930,
+      "start_page": 257,
+      "end_page": 259
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "preface",
+      "start_line": 19931,
+      "end_line": 19932,
+      "start_page": 259,
+      "end_page": 259
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:sri_rag",
+      "start_line": 19933,
+      "end_line": 21029,
+      "start_page": 259,
+      "end_page": 370
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:sri_rag_ki_war",
+      "start_line": 21030,
+      "end_line": 21070,
+      "start_page": 278,
+      "end_page": 279
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:majh_ki_war",
+      "start_line": 21071,
+      "end_line": 22198,
+      "start_page": 28,
+      "end_page": 296
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:gauri_ashtapadi",
+      "start_line": 22199,
+      "end_line": 22631,
+      "start_page": 296,
+      "end_page": 302
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:gauri_chhant",
+      "start_line": 22632,
+      "end_line": 23310,
+      "start_page": 302,
+      "end_page": 312
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:asa_ashtapadi",
+      "start_line": 23311,
+      "end_line": 23820,
+      "start_page": 312,
+      "end_page": 320
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:asa_chhant",
+      "start_line": 23821,
+      "end_line": 24092,
+      "start_page": 320,
+      "end_page": 324
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:gujari_ashtapadi",
+      "start_line": 24093,
+      "end_line": 24302,
+      "start_page": 324,
+      "end_page": 327
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:wadhans_chhant",
+      "start_line": 24303,
+      "end_line": 24372,
+      "start_page": 327,
+      "end_page": 328
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:wadhans_alahanian",
+      "start_line": 24373,
+      "end_line": 24403,
+      "start_page": 328,
+      "end_page": 329
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:wadhans_ki_war",
+      "start_line": 24404,
+      "end_line": 24634,
+      "start_page": 329,
+      "end_page": 332
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:sorath_ashtapadi",
+      "start_line": 24635,
+      "end_line": 25067,
+      "start_page": 332,
+      "end_page": 339
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:dhanasari_asiitapadi",
+      "start_line": 25068,
+      "end_line": 25101,
+      "start_page": 339,
+      "end_page": 339
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:dhanasari_chhant",
+      "start_line": 25102,
+      "end_line": 25151,
+      "start_page": 339,
+      "end_page": 340
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:suhi_ashtapadi",
+      "start_line": 25152,
+      "end_line": 25282,
+      "start_page": 340,
+      "end_page": 342
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:suhi_chhant",
+      "start_line": 25283,
+      "end_line": 25392,
+      "start_page": 342,
+      "end_page": 344
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:suhi_ki_war",
+      "start_line": 25393,
+      "end_line": 25658,
+      "start_page": 344,
+      "end_page": 348
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:ramkali",
+      "start_line": 25659,
+      "end_line": 26170,
+      "start_page": 348,
+      "end_page": 355
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:ramkali_ki_war_i",
+      "start_line": 26171,
+      "end_line": 26608,
+      "start_page": 36,
+      "end_page": 362
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:maru_solhe",
+      "start_line": 26609,
+      "end_line": 27047,
+      "start_page": 362,
+      "end_page": 369
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:maru_ki_war_i",
+      "start_line": 27048,
+      "end_line": 27121,
+      "start_page": 369,
+      "end_page": 369
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:bhairo",
+      "start_line": 27122,
+      "end_line": 27208,
+      "start_page": 369,
+      "end_page": 371
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:sarang_ki_war",
+      "start_line": 27209,
+      "end_line": 27447,
+      "start_page": 371,
+      "end_page": 375
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:malar_ashtapadi",
+      "start_line": 27448,
+      "end_line": 27508,
+      "start_page": 375,
+      "end_page": 376
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:malar_ki_war",
+      "start_line": 27509,
+      "end_line": 27640,
+      "start_page": 376,
+      "end_page": 378
+    },
+    {
+      "section": "hymns_by_rag",
+      "chapter": "rag:prabhati_ashtapadi",
+      "start_line": 27641,
+      "end_line": 27704,
+      "start_page": 378,
+      "end_page": 379
+    },
+    {
+      "section": "additional_sloks",
+      "chapter": "main",
+      "start_line": 27705,
+      "end_line": 27940,
+      "start_page": 379,
+      "end_page": 383
+    },
+    {
+      "section": "colophon",
+      "chapter": "main",
+      "start_line": 27941,
+      "end_line": 27956,
+      "start_page": 383,
+      "end_page": 383
+    }
+  ]
+}

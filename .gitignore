@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local caches & large binaries (exceeds GitHub 100 MB limit or re-fetchable)
+data/sggs/shabados.sqlite
+data/sggs/raw/
+data/other/mahan_kosh/
+
+# Working runtime state (reproducible from pipeline + cached sources)
+work/state.db
+work/state.db-wal
+work/state.db-shm
+work/logs/
+work/.lock
+work/idf.json
+work/idf_other.json
+work/glossary/prompts/
+*.tmp*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
