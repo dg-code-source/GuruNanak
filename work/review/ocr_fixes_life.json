@@ -616,6 +616,582 @@
     {
       "find": "are tl iiGuru’s Sikhs recognized.",
       "replace": "are the Guru’s Sikhs recognized."
+    },
+    {
+      "find": "N. Wlien I h ok carefully",
+      "replace": "N. When I look carefully"
+    },
+    {
+      "find": "made/A world",
+      "replace": "made the world"
+    },
+    {
+      "find": "Matte/s progressed",
+      "replace": "Matters progressed"
+    },
+    {
+      "find": "wandering mind, 0 Rukn-ul-Din",
+      "replace": "wandering mind, O Rukn-ul-Din"
+    },
+    {
+      "find": "A.11 the world",
+      "replace": "All the world"
+    },
+    {
+      "find": "KlI. The Creator",
+      "replace": "KH. The Creator"
+    },
+    {
+      "find": "patti cr tablet",
+      "replace": "patti or tablet"
+    },
+    {
+      "find": "astr iy.",
+      "replace": "astray."
+    },
+    {
+      "find": "leadcst",
+      "replace": "leadest"
+    },
+    {
+      "find": "favourcst",
+      "replace": "favourest"
+    },
+    {
+      "find": "departclh ail",
+      "replace": "departeth all"
+    },
+    {
+      "find": "destroyetli",
+      "replace": "destroyeth"
+    },
+    {
+      "find": "dt stroyeth worldh love : i' i it only",
+      "replace": "destroyeth worldly love :"
+    },
+    {
+      "find": "dwellcth",
+      "replace": "dwelleth"
+    },
+    {
+      "find": "issucth",
+      "replace": "issueth"
+    },
+    {
+      "find": "iiot the play",
+      "replace": "not the play"
+    },
+    {
+      "find": "kiiigs and lords",
+      "replace": "kings and lords"
+    },
+    {
+      "find": "eighty-foui lakhs",
+      "replace": "eighty-four lakhs"
+    },
+    {
+      "find": "JH. Wliy die",
+      "replace": "JH. Why die"
+    },
+    {
+      "find": "Nanak’ s",
+      "replace": "Nanak’s"
+    },
+    {
+      "find": "Nanak' s",
+      "replace": "Nanak’s"
+    },
+    {
+      "find": "God’ s",
+      "replace": "God’s"
+    },
+    {
+      "find": "God' s",
+      "replace": "God’s"
+    },
+    {
+      "find": "God s court",
+      "replace": "God’s court"
+    },
+    {
+      "find": "Nanak s arrival",
+      "replace": "Nanak’s arrival"
+    },
+    {
+      "find": "people s spells",
+      "replace": "people’s spells"
+    },
+    {
+      "find": "Yet/ii he forget",
+      "replace": "Yet if he forget"
+    },
+    {
+      "find": "the teacher , who",
+      "replace": "the teacher, who"
+    },
+    {
+      "find": "daughter — 1 am pleased",
+      "replace": "daughter — I am pleased"
+    },
+    {
+      "find": "showcth",
+      "replace": "showeth"
+    },
+    {
+      "find": "N anak,",
+      "replace": "Nanak,"
+    },
+    {
+      "find": "ssitisfieth iiimself",
+      "replace": "satisfieth himself"
+    },
+    {
+      "find": "m obedience to his",
+      "replace": "in obedience to his"
+    },
+    {
+      "find": "the divine Guru/",
+      "replace": "the divine Guru."
+    },
+    {
+      "find": "prayers, five times foi prayer",
+      "replace": "prayers, five times for prayer"
+    },
+    {
+      "find": "There are iive prayers",
+      "replace": "There are five prayers"
+    },
+    {
+      "find": "deemeth hirrsr’f worthless",
+      "replace": "deemeth himself worthless"
+    },
+    {
+      "find": "he will enj oy her",
+      "replace": "he will enjoy her"
+    },
+    {
+      "find": "whose rpbes are",
+      "replace": "whose robes are"
+    },
+    {
+      "find": "On seeing them* the",
+      "replace": "On seeing them, the"
+    },
+    {
+      "find": "yet /e eat not",
+      "replace": "yet ye eat not"
+    },
+    {
+      "find": "it ’'e/ould be",
+      "replace": "it would be"
+    },
+    {
+      "find": "givers sl.ould go",
+      "replace": "givers should go"
+    },
+    {
+      "find": "in vhat sin consisteth",
+      "replace": "in what sin consisteth"
+    },
+    {
+      "find": "when near t, devour",
+      "replace": "when near it, devour"
+    },
+    {
+      "find": "know not iivine knowledge",
+      "replace": "know not divine knowledge"
+    },
+    {
+      "find": "no mental syes.",
+      "replace": "no mental eyes."
+    },
+    {
+      "find": "Thou consider est",
+      "replace": "Thou considerest"
+    },
+    {
+      "find": "salute v th the addition",
+      "replace": "salute with the addition"
+    },
+    {
+      "find": "fhrew water towards",
+      "replace": "threw water towards"
+    },
+    {
+      "find": "frqm Lalo’s bread",
+      "replace": "from Lalo’s bread"
+    },
+    {
+      "find": "thantht'ir",
+      "replace": "than their"
+    },
+    {
+      "find": "Shake tht'ir feet",
+      "replace": "Shake their feet"
+    },
+    {
+      "find": "the fire,i the garden",
+      "replace": "the fire, the garden"
+    },
+    {
+      "find": "‘ 0 religious teacher",
+      "replace": "‘O religious teacher"
+    },
+    {
+      "find": "and m a moment a masha",
+      "replace": "and in a moment a masha"
+    },
+    {
+      "find": "hearken, 0 foolish",
+      "replace": "hearken, O foolish"
+    },
+    {
+      "find": "Arabic mashsha , a striver",
+      "replace": "Arabic mashsha, a striver"
+    },
+    {
+      "find": "horsernanship",
+      "replace": "horsemanship"
+    },
+    {
+      "find": "neighbditing shopkeeper",
+      "replace": "neighbouring shopkeeper"
+    },
+    {
+      "find": "to the Guru, whc sat",
+      "replace": "to the Guru, who sat"
+    },
+    {
+      "find": "‘ 0 Mardana,",
+      "replace": "‘O Mardana,"
+    },
+    {
+      "find": "serveth Him*",
+      "replace": "serveth Him."
+    },
+    {
+      "find": "Whatever happenet ",
+      "replace": "Whatever happeneth "
+    },
+    {
+      "find": "andthy property",
+      "replace": "and thy property"
+    },
+    {
+      "find": "Saith Farid, 0 my companions",
+      "replace": "Saith Farid, O my companions"
+    },
+    {
+      "find": "pleasant v isit to Shaikh",
+      "replace": "pleasant visit to Shaikh"
+    },
+    {
+      "find": "Shaikl: Brahm",
+      "replace": "Shaikh Brahm"
+    },
+    {
+      "find": "The people, anrii ed that",
+      "replace": "The people, annoyed that"
+    },
+    {
+      "find": "While driitking, it was",
+      "replace": "While drinking, it was"
+    },
+    {
+      "find": "noi suffer from him",
+      "replace": "nor suffer from him"
+    },
+    {
+      "find": "\"we ’ , said the Guru",
+      "replace": "\"we’, said the Guru"
+    },
+    {
+      "find": "enough oi travel",
+      "replace": "enough of travel"
+    },
+    {
+      "find": "sin entcreth the mind",
+      "replace": "sin entereth the mind"
+    },
+    {
+      "find": "after hh long absence",
+      "replace": "after his long absence"
+    },
+    {
+      "find": "knife m use the lower",
+      "replace": "knife in use the lower"
+    },
+    {
+      "find": "performed v ithout two",
+      "replace": "performed without two"
+    },
+    {
+      "find": "then s hook hands",
+      "replace": "then shook hands"
+    },
+    {
+      "find": "service, 0 King.i",
+      "replace": "service, O King."
+    },
+    {
+      "find": "‘ If thou, 0 Emperor,",
+      "replace": "‘If thou, O Emperor,"
+    },
+    {
+      "find": "God appcaretli dressed",
+      "replace": "God appeareth dressed"
+    },
+    {
+      "find": "should contiiiue from",
+      "replace": "should continue from"
+    },
+    {
+      "find": "the moidth is defiled",
+      "replace": "the mouth is defiled"
+    },
+    {
+      "find": "an officei of Ba bar’s",
+      "replace": "an officer of Babar’s"
+    },
+    {
+      "find": "and saiig hymns",
+      "replace": "and sang hymns"
+    },
+    {
+      "find": "on the subj ect of humility",
+      "replace": "on the subject of humility"
+    },
+    {
+      "find": "he .who is tenderhearted",
+      "replace": "he who is tenderhearted"
+    },
+    {
+      "find": "A Jogi, a jan gam . didst",
+      "replace": "A Jogi, a jangam, didst"
+    },
+    {
+      "find": "hath b ome pure",
+      "replace": "hath become pure"
+    },
+    {
+      "find": "woman ris h up",
+      "replace": "woman riseth up"
+    },
+    {
+      "find": "allow me to go to Him, r will go.",
+      "replace": "allow me to go to Him, I will go."
+    },
+    {
+      "find": "ask my /Guru",
+      "replace": "ask my Guru"
+    },
+    {
+      "find": "The j at is over, the cool season",
+      "replace": "The heat is over, the cool season"
+    },
+    {
+      "find": "on seeing mis my mind",
+      "replace": "on seeing this my mind"
+    },
+    {
+      "find": "Ifi Assu come",
+      "replace": "In Assu come"
+    },
+    {
+      "find": "an interr view ;",
+      "replace": "an interview ;"
+    },
+    {
+      "find": "pleasant for . those who",
+      "replace": "pleasant for those who"
+    },
+    {
+      "find": "arranged j the Creator",
+      "replace": "arranged ; the Creator"
+    },
+    {
+      "find": "dear Ldrd is obtained",
+      "replace": "dear Lord is obtained"
+    },
+    {
+      "find": "day and nigly: ;",
+      "replace": "day and night ;"
+    },
+    {
+      "find": "2 gharis = i muhurat muhurats = i pahar 8 pahars = i day",
+      "replace": "2 gharis = 1 muhurat 4 muhurats = 1 pahar 8 pahars = 1 day"
+    },
+    {
+      "find": "ucirrels may arise",
+      "replace": "quarrels may arise"
+    },
+    {
+      "find": "When the ifriend,",
+      "replace": "When the friend,"
+    },
+    {
+      "find": "be re nightfall",
+      "replace": "before nightfall"
+    },
+    {
+      "find": "shouldreceive nectar",
+      "replace": "should receive nectar"
+    },
+    {
+      "find": "aho singcth its lays",
+      "replace": "also singeth its lays"
+    },
+    {
+      "find": "enjoy eth every happiness",
+      "replace": "enjoyeth every happiness"
+    },
+    {
+      "find": "mansions of ihe body",
+      "replace": "mansions of the body"
+    },
+    {
+      "find": "tenqyple of ihe body",
+      "replace": "temple of the body"
+    },
+    {
+      "find": "the Beloired be forgotten",
+      "replace": "the Beloved be forgotten"
+    },
+    {
+      "find": "verd et Verdoyani, oii determined",
+      "replace": "verd et verdoyant, on determined"
+    },
+    {
+      "find": "donnent k cette Fontaine",
+      "replace": "donnent à cette Fontaine"
+    },
+    {
+      "find": "de Timmortalit . Parce que Tarbre",
+      "replace": "de l’immortalité. Parce que l’arbre"
+    },
+    {
+      "find": "bought that he worshipped",
+      "replace": "thought that he worshipped"
+    },
+    {
+      "find": "thinks of od at",
+      "replace": "thinks of God at"
+    },
+    {
+      "find": "Afl;gr a pause",
+      "replace": "After a pause"
+    },
+    {
+      "find": "Gopi Chand w as bathing",
+      "replace": "Gopi Chand was bathing"
+    },
+    {
+      "find": "whose wgital,",
+      "replace": "whose capital,"
+    },
+    {
+      "find": "was then Dfiibgarh,",
+      "replace": "was then Dhubgarh,"
+    },
+    {
+      "find": "mother Men ati",
+      "replace": "mother Menavati"
+    },
+    {
+      "find": "Raja BhartharPs sister",
+      "replace": "Raja Bharthari’s sister"
+    },
+    {
+      "find": "Gopi Chand lould become",
+      "replace": "Gopi Chand would become"
+    },
+    {
+      "find": "fear of siiffering",
+      "replace": "fear of suffering"
+    },
+    {
+      "find": "no husband wf'epeth",
+      "replace": "no husband weepeth"
+    },
+    {
+      "find": "It is redded that",
+      "replace": "It is related that"
+    },
+    {
+      "find": "on his journej e joined",
+      "replace": "on his journey he joined"
+    },
+    {
+      "find": "The pilgrim , offered",
+      "replace": "The pilgrim offered"
+    },
+    {
+      "find": "into a boat, 1 have searched",
+      "replace": "into a boat, I have searched"
+    },
+    {
+      "find": "wept, 0 Father,",
+      "replace": "wept, O Father,"
+    },
+    {
+      "find": "every one mustj depart",
+      "replace": "every one must depart"
+    },
+    {
+      "find": "J aidev and N ama",
+      "replace": "Jaidev and Nama"
+    },
+    {
+      "find": "eigh'.y-four lakhs",
+      "replace": "eighty-four lakhs"
+    },
+    {
+      "find": "harwdnal,",
+      "replace": "barwanal,"
+    },
+    {
+      "find": "b \"iag them to his",
+      "replace": "bring them to his"
+    },
+    {
+      "find": "qquarrels may arise",
+      "replace": "quarrels may arise"
+    },
+    {
+      "find": "sweet basil rnay indeed",
+      "replace": "sweet basil may indeed"
+    },
+    {
+      "find": "about four rniles from",
+      "replace": "about four miles from"
+    },
+    {
+      "find": "of the souk of ancestors",
+      "replace": "of the souls of ancestors"
+    },
+    {
+      "find": "sidhs and stri vers,",
+      "replace": "sidhs and strivers,"
+    },
+    {
+      "find": "SriRagPahare. and turnalia.",
+      "replace": ""
+    },
+    {
+      "find": "inquired wljo the gurus",
+      "replace": "inquired who the gurus"
+    },
+    {
+      "find": "climate of the Pan jab,",
+      "replace": "climate of the Panjab,"
+    },
+    {
+      "find": "and rebeckplayer Mardana",
+      "replace": "and rebeck-player Mardana"
+    },
+    {
+      "find": "saturnalia. spectacle.",
+      "replace": "saturnalia."
     }
   ]
 }
