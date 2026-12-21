@@ -13,7 +13,7 @@ Generated from `output/vol1_enriched.jsonl` — **0 Gurmukhi**.
 - **`not_located` total:** **330**
   - Confirmed narrative prose / editorial lead-ins / lost texts: **177**
   - Editorial headings (`p3b:heading_excluded` + `ch10.0083` title): **151**
-  - OCR artifact exclusions (`ch02.0090`, `ch06.0141`): **2**
+  - OCR artifact exclusions (`ch02.0090` printer garbage verified no missing verse via Wikisource; `ch06.0141` split *papiha* footnote cleaned to `"plaintive strains are"`): **2**
 
 ## Chapter-by-Chapter Breakdown
 

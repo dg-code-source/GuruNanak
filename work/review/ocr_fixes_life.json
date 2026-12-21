@@ -1288,6 +1288,466 @@
     {
       "find": ". * I know that Thou art not distant",
       "replace": "I know that Thou art not distant"
+    },
+    {
+      "find": "with much nois and energy",
+      "replace": "with much noise and energy"
+    },
+    {
+      "find": "He wlio fashioned vessels",
+      "replace": "He who fashioned vessels"
+    },
+    {
+      "find": "slave, who war dered in",
+      "replace": "slave, who wandered in"
+    },
+    {
+      "find": "There is One wlio taketh",
+      "replace": "There is One who taketh"
+    },
+    {
+      "find": "What God lialli to give",
+      "replace": "What God hath to give"
+    },
+    {
+      "find": "whose minds arc attached",
+      "replace": "whose minds are attached"
+    },
+    {
+      "find": "w: ider and lieed not",
+      "replace": "wander and heed not"
+    },
+    {
+      "find": "forgetteth tlie letter",
+      "replace": "forgetteth the letter"
+    },
+    {
+      "find": "Laving created creatures He appointed them all to fheir duties",
+      "replace": "Having created creatures He appointed them all to their duties"
+    },
+    {
+      "find": "He givt‘tli eating and drinking",
+      "replace": "He giveth eating and drinking"
+    },
+    {
+      "find": "with whom Nihak associated",
+      "replace": "with whom Nanak associated"
+    },
+    {
+      "find": "Taiwan di",
+      "replace": "Talwandi"
+    },
+    {
+      "find": "pafterre",
+      "replace": "parterre"
+    },
+    {
+      "find": "Until a. feoy is so invested",
+      "replace": "Until a boy is so invested"
+    },
+    {
+      "find": "Thou purchases! a janeu",
+      "replace": "Thou purchasest a janeu"
+    },
+    {
+      "find": "countless falsehoods itid countless",
+      "replace": "countless falsehoods and countless"
+    },
+    {
+      "find": "for whom bauds play",
+      "replace": "for whom bands play"
+    },
+    {
+      "find": "imbued with the N ame obtaineth",
+      "replace": "imbued with the Name obtaineth"
+    },
+    {
+      "find": "Pjfiysician, go home",
+      "replace": "Physician, go home"
+    },
+    {
+      "find": "crumbleth away and hecometh useless",
+      "replace": "crumbleth away and becometh useless"
+    },
+    {
+      "find": "physiciaij drew back, '-.tood still",
+      "replace": "physician drew back, stood still"
+    },
+    {
+      "find": "beasts created hy Thee",
+      "replace": "beasts created by Thee"
+    },
+    {
+      "find": "GujranwaJa",
+      "replace": "Gujranwala"
+    },
+    {
+      "find": "peojded",
+      "replace": "peopled"
+    },
+    {
+      "find": "what can be stid or heard",
+      "replace": "what can be said or heard"
+    },
+    {
+      "find": "went to the G ivernor.",
+      "replace": "went to the Governor."
+    },
+    {
+      "find": "fhou shoufi",
+      "replace": "thou should"
+    },
+    {
+      "find": "idle liprepetition",
+      "replace": "idle lip repetition"
+    },
+    {
+      "find": "Vhen ",
+      "replace": "When "
+    },
+    {
+      "find": "Tiie Gum",
+      "replace": "The Guru"
+    },
+    {
+      "find": "If ihou suppose that man shall be saved by himself, he jhall not",
+      "replace": "If thou suppose that man shall be saved by himself, he shall not"
+    },
+    {
+      "find": "not divine knowiedge or",
+      "replace": "not divine knowledge or"
+    },
+    {
+      "find": "cotton are oroduced from water",
+      "replace": "cotton are produced from water"
+    },
+    {
+      "find": "take rosaries in.isyour hands",
+      "replace": "take rosaries in your hands"
+    },
+    {
+      "find": "best who walket not in",
+      "replace": "best who walketh not in"
+    },
+    {
+      "find": "should appraise Xhy worth",
+      "replace": "should appraise Thy worth"
+    },
+    {
+      "find": "land, the gether and upper regions",
+      "replace": "land, the nether and upper regions"
+    },
+    {
+      "find": "knoweth that (' od is everywhere",
+      "replace": "knoweth that God is everywhere"
+    },
+    {
+      "find": "The king dwolleth with those",
+      "replace": "The king dwelleth with those"
+    },
+    {
+      "find": "Ganges and Banai as to me",
+      "replace": "Ganges and Banaras to me"
+    },
+    {
+      "find": "again it departetl naked",
+      "replace": "again it departeth naked"
+    },
+    {
+      "find": "meditate upor Him in thy heart",
+      "replace": "meditate upon Him in thy heart"
+    },
+    {
+      "find": "He who has not xed his thoughts",
+      "replace": "He who has not fixed his thoughts"
+    },
+    {
+      "find": "trys ting",
+      "replace": "trysting"
+    },
+    {
+      "find": "Arabic mashsha, a striver",
+      "replace": "Arabic mashshaq, a striver"
+    },
+    {
+      "find": "woman, why searches! thou abroad",
+      "replace": "woman, why searchest thou abroad"
+    },
+    {
+      "find": "Nay, tliey cease not to beg",
+      "replace": "Nay, they cease not to beg"
+    },
+    {
+      "find": "His ?nodus operandi",
+      "replace": "His modus operandi"
+    },
+    {
+      "find": "Thou hast a thousana forms",
+      "replace": "Thou hast a thousand forms"
+    },
+    {
+      "find": "saved through fear of God. ■",
+      "replace": "saved through fear of God."
+    },
+    {
+      "find": "celebrated in ong and story",
+      "replace": "celebrated in song and story"
+    },
+    {
+      "find": "plaintive strains are , u % a",
+      "replace": "plaintive strains are"
+    },
+    {
+      "find": "Thou hestowest a throne",
+      "replace": "Thou bestowest a throne"
+    },
+    {
+      "find": "sun and moon shall shine lor thee",
+      "replace": "sun and moon shall shine for thee"
+    },
+    {
+      "find": "worldly love. fhe d",
+      "replace": "worldly love. The d"
+    },
+    {
+      "find": "and thou shalt bt saved",
+      "replace": "and thou shalt be saved"
+    },
+    {
+      "find": "Pome, my sisters and dear companions, embrace me. ff ' aving embraced me",
+      "replace": "Come, my sisters and dear companions, embrace me. Having embraced me"
+    },
+    {
+      "find": "then he obtaiheth understanding",
+      "replace": "then he obtaineth understanding"
+    },
+    {
+      "find": "Mardaria",
+      "replace": "Mardana"
+    },
+    {
+      "find": "sin entereth fhe mind",
+      "replace": "sin entereth the mind"
+    },
+    {
+      "find": "sin enterett the mind",
+      "replace": "sin entereth the mind"
+    },
+    {
+      "find": "sin enteretl the mind",
+      "replace": "sin entereth the mind"
+    },
+    {
+      "find": "tell me at what thor art offended",
+      "replace": "tell me at what thou art offended"
+    },
+    {
+      "find": "and appointetl His creatures",
+      "replace": "and appointeth His creatures"
+    },
+    {
+      "find": "extract odonr from it",
+      "replace": "extract odour from it"
+    },
+    {
+      "find": "appear ready jor your celestial",
+      "replace": "appear ready for your celestial"
+    },
+    {
+      "find": "and I hav': no desire",
+      "replace": "and I have no desire"
+    },
+    {
+      "find": "as it pleasetb Thee, so Tliou decidest",
+      "replace": "as it pleaseth Thee, so Thou decidest"
+    },
+    {
+      "find": "Pi ophet",
+      "replace": "Prophet"
+    },
+    {
+      "find": "added that Wwas not leading",
+      "replace": "added that he was not leading"
+    },
+    {
+      "find": "He wijl not be allowed",
+      "replace": "He will not be allowed"
+    },
+    {
+      "find": "She shap not be able",
+      "replace": "She shall not be able"
+    },
+    {
+      "find": "Guru and Mardana wer. spared",
+      "replace": "Guru and Mardana were spared"
+    },
+    {
+      "find": "what had hap- * ened to them",
+      "replace": "what had happened to them"
+    },
+    {
+      "find": "sit and ween in pain",
+      "replace": "sit and weep in pain"
+    },
+    {
+      "find": "Wealth ever beatelh the soul",
+      "replace": "Wealth ever beateth the soul"
+    },
+    {
+      "find": "your language Lath been changed",
+      "replace": "your language hath been changed"
+    },
+    {
+      "find": "repeating the Sirnritis",
+      "replace": "repeating the Simritis"
+    },
+    {
+      "find": "one ghari by rem mbering the Name",
+      "replace": "one ghari by remembering the Name"
+    },
+    {
+      "find": "at his departuie taking",
+      "replace": "at his departure taking"
+    },
+    {
+      "find": "another irterview",
+      "replace": "another interview"
+    },
+    {
+      "find": "should be vdothed with robes",
+      "replace": "should be clothed with robes"
+    },
+    {
+      "find": "death was true and Ife false",
+      "replace": "death was true and life false"
+    },
+    {
+      "find": "betvteen",
+      "replace": "between"
+    },
+    {
+      "find": "north-east direction, ?nd took up",
+      "replace": "north-east direction, and took up"
+    },
+    {
+      "find": "Eating rice lioiled in milk",
+      "replace": "Eating rice boiled in milk"
+    },
+    {
+      "find": "avoiding manmukh harm (per vers e acts)",
+      "replace": "avoiding manmukh karm (perverse acts)"
+    },
+    {
+      "find": "at her gate, sayings ‘ Coxm, take compassion",
+      "replace": "at her gate, saying, ‘ Come, take compassion"
+    },
+    {
+      "find": "Dear One hath gotie abroad",
+      "replace": "Dear One hath gone abroad"
+    },
+    {
+      "find": "the flash ofc the lightning",
+      "replace": "the flash of the lightning"
+    },
+    {
+      "find": "dwell in their owjt homes",
+      "replace": "dwell in their own homes"
+    },
+    {
+      "find": "liearing",
+      "replace": "hearing"
+    },
+    {
+      "find": "de vie toit dans ce Paradis",
+      "replace": "de vie étoit dans ce Paradis"
+    },
+    {
+      "find": "He who repeafeth not",
+      "replace": "He who repeateth not"
+    },
+    {
+      "find": "Sara vagi",
+      "replace": "Saravagi"
+    },
+    {
+      "find": "was a J ogi.",
+      "replace": "was a Jogi."
+    },
+    {
+      "find": "The J ogis then desired to know if he were a J ogi",
+      "replace": "The Jogis then desired to know if he were a Jogi"
+    },
+    {
+      "find": "nevei diethr All the gods",
+      "replace": "never dieth. All the gods"
+    },
+    {
+      "find": "Then was nof day",
+      "replace": "Then was not day"
+    },
+    {
+      "find": "caste, or birth ; \" lor did any one",
+      "replace": "caste, or birth ; nor did any one"
+    },
+    {
+      "find": "in wliose hearts the one God",
+      "replace": "in whose hearts the one God"
+    },
+    {
+      "find": "Gqrakh-Hatari",
+      "replace": "Gorakh-Hatari"
+    },
+    {
+      "find": "spiritucil",
+      "replace": "spiritual"
+    },
+    {
+      "find": "fiardana’s son",
+      "replace": "Mardana’s son"
+    },
+    {
+      "find": "gold coin ton the road",
+      "replace": "gold coins on the road"
+    },
+    {
+      "find": "orburieth",
+      "replace": "or burieth"
+    },
+    {
+      "find": "cry of pain. Hfe endured",
+      "replace": "cry of pain. He endured"
+    },
+    {
+      "find": "palds i Buiea frondosa)",
+      "replace": "palas (Butea frondosa)"
+    },
+    {
+      "find": "anothei",
+      "replace": "another"
+    },
+    {
+      "find": "Linder ",
+      "replace": "under "
+    },
+    {
+      "find": "went to dis- Jharge the duties",
+      "replace": "went to discharge the duties"
+    },
+    {
+      "find": "turn to his teaching, hose who witnessed",
+      "replace": "turn to his teaching, those who witnessed"
+    },
+    {
+      "find": "daughter of Muia, a resident",
+      "replace": "daughter of Mula, a resident"
+    },
+    {
+      "find": "The Driest then explained",
+      "replace": "The priest then explained"
+    },
+    {
+      "find": "ausgi bien que du fruit",
+      "replace": "aussi bien que du fruit"
     }
   ]
 }
