@@ -1748,6 +1748,10 @@
     {
       "find": "ausgi bien que du fruit",
       "replace": "aussi bien que du fruit"
+    },
+    {
+      "find": "define manmukh harm more particularly",
+      "replace": "define manmukh karm more particularly"
     }
   ]
 }
