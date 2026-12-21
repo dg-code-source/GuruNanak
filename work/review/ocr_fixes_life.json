@@ -1,0 +1,621 @@
+{
+  "scope": "life (ch01-ch17) display & projection layers only; original OCR txt untouched",
+  "fixes": [
+    {
+      "find": "SIEH. I B as in the previous",
+      "replace": "as in the previous"
+    },
+    {
+      "find": "8JKH. I Krishan,",
+      "replace": "Krishan,"
+    },
+    {
+      "find": "S*KH. I Q as when the sun rises",
+      "replace": "as when the sun rises"
+    },
+    {
+      "find": "« Sri Rag. of spiritual sovereignty",
+      "replace": "of spiritual sovereignty"
+    },
+    {
+      "find": "made « Suhi. him obeisance",
+      "replace": "made him obeisance"
+    },
+    {
+      "find": "and of Rajputs. il6",
+      "replace": "and of Rajputs."
+    },
+    {
+      "find": "pray to God for his re- I2I",
+      "replace": "pray to God for his recovery."
+    },
+    {
+      "find": "God's favour? lOI",
+      "replace": "God's favour?"
+    },
+    {
+      "find": "do. obeisance to him i6i",
+      "replace": "do obeisance to him."
+    },
+    {
+      "find": "i66 No incantations",
+      "replace": "No incantations"
+    },
+    {
+      "find": "on account of his pride. i68 patched",
+      "replace": "on account of his pride. dispatched"
+    },
+    {
+      "find": "at a watch i32 before day.",
+      "replace": "at a watch before day."
+    },
+    {
+      "find": "i86 The Sikhs who had",
+      "replace": "The Sikhs who had"
+    },
+    {
+      "find": "6o visias = i chasia 6o chasias =r i pal 6o pals = I ghari",
+      "replace": "60 visias = 1 chasia 60 chasias = 1 pal 60 pals = 1 ghari"
+    },
+    {
+      "find": "6o visias = i chasia 6o chasias = r i pal 6o pals = I ghari",
+      "replace": "60 visias = 1 chasia 60 chasias = 1 pal 60 pals = 1 ghari"
+    },
+    {
+      "find": "8o May it not be that",
+      "replace": "May it not be that"
+    },
+    {
+      "find": "stanza : — ,37",
+      "replace": "stanza : —"
+    },
+    {
+      "find": "with which Nana): had",
+      "replace": "with which Nanak had"
+    },
+    {
+      "find": "on that o('casion",
+      "replace": "on that occasion"
+    },
+    {
+      "find": "rernaineth ob('dient to His (ommands,",
+      "replace": "remaineth obedient to His commands,"
+    },
+    {
+      "find": "over evervtliiTig ;",
+      "replace": "over everything ;"
+    },
+    {
+      "find": "I see no ( Iher //.an (lod.",
+      "replace": "I see no other than God."
+    },
+    {
+      "find": "the one (n)d dwellcth in the heart.",
+      "replace": "the one God dwelleth in the heart."
+    },
+    {
+      "find": "attached to (iocks feet.",
+      "replace": "attached to God’s feet."
+    },
+    {
+      "find": "on whom H(‘ looketl:: with favour.",
+      "replace": "on whom He looketh with favour."
+    },
+    {
+      "find": "gave them sust6liance.",
+      "replace": "gave them sustenance."
+    },
+    {
+      "find": "said, * To your accomplishments",
+      "replace": "said, ‘To your accomplishments"
+    },
+    {
+      "find": "divine knowledge \\ He then",
+      "replace": "divine knowledge.’ He then"
+    },
+    {
+      "find": "their advert into the world",
+      "replace": "their advent into the world"
+    },
+    {
+      "find": "hast thon forgotten Him",
+      "replace": "hast thou forgotten Him"
+    },
+    {
+      "find": "who undeistandeth by means",
+      "replace": "who understandeth by means"
+    },
+    {
+      "find": "He wlio knoweth divine knowledge",
+      "replace": "He who knoweth divine knowledge"
+    },
+    {
+      "find": "Rukn-uLDin’s",
+      "replace": "Rukn-ul-Din’s"
+    },
+    {
+      "find": "Renounce herejsy",
+      "replace": "Renounce heresy"
+    },
+    {
+      "find": "touch thee at rll,",
+      "replace": "touch thee at all,"
+    },
+    {
+      "find": "passions,. 0 liukn-ul-Din,",
+      "replace": "passions, O Rukn-ul-Din,"
+    },
+    {
+      "find": "saith NmHak,",
+      "replace": "saith Nanak,"
+    },
+    {
+      "find": "O Rukn-ul- Diu ? »",
+      "replace": "O Rukn-ul-Din ?’"
+    },
+    {
+      "find": "why thinkesr thou not on Him, O igrtorant man ?",
+      "replace": "why thinkest thou not on Him, O ignorant man ?"
+    },
+    {
+      "find": "in th'' Granth Sahib,",
+      "replace": "in the Granth Sahib,"
+    },
+    {
+      "find": "this unpracticH defence.",
+      "replace": "this unpractical defence."
+    },
+    {
+      "find": "as a perfect saini,",
+      "replace": "as a perfect saint,"
+    },
+    {
+      "find": "deemed almost* an outcast",
+      "replace": "deemed almost an outcast"
+    },
+    {
+      "find": "basis ||if the Hindu religion",
+      "replace": "basis of the Hindu religion"
+    },
+    {
+      "find": "the soul departetL without it.",
+      "replace": "the soul departeth without it."
+    },
+    {
+      "find": "custom of weeing a janeu",
+      "replace": "custom of wearing a janeu"
+    },
+    {
+      "find": "religious wi|| E wearing it.",
+      "replace": "religious without wearing it."
+    },
+    {
+      "find": "familiarly iddrJ d the Guru",
+      "replace": "familiarly addressed the Guru"
+    },
+    {
+      "find": "but a chiM of yesterday",
+      "replace": "but a child of yesterday"
+    },
+    {
+      "find": "When it becofUeth old",
+      "replace": "When it becometh old"
+    },
+    {
+      "find": "declined aU physical exertion",
+      "replace": "declined all physical exertion"
+    },
+    {
+      "find": "the field to t%H",
+      "replace": "the field to till"
+    },
+    {
+      "find": "and hi§ soul be made pure",
+      "replace": "and his soul be made pure"
+    },
+    {
+      "find": "then the physiciaij drew back",
+      "replace": "then the physician drew back"
+    },
+    {
+      "find": "spring hafVest,",
+      "replace": "spring harvest,"
+    },
+    {
+      "find": "thy • sovereignty shall",
+      "replace": "thy sovereignty shall"
+    },
+    {
+      "find": "any order ’Bte pleased,",
+      "replace": "any order he pleased,"
+    },
+    {
+      "find": "fallen into llisuse in Northern",
+      "replace": "fallen into disuse in Northern"
+    },
+    {
+      "find": "goat-gut kith steel strings",
+      "replace": "goat-gut with steel strings"
+    },
+    {
+      "find": "unoorn, selLexistent, great, and boantiful/",
+      "replace": "unborn, self-existent, great, and bountiful."
+    },
+    {
+      "find": "look of kindness i esteth,",
+      "replace": "look of kindness resteth,"
+    },
+    {
+      "find": "Thou se&t and hearest",
+      "replace": "Thou seest and hearest"
+    },
+    {
+      "find": "Who art thou .? | The following",
+      "replace": "Who art thou ?’ The following"
+    },
+    {
+      "find": "mad upon the jLord.",
+      "replace": "mad upon the Lord."
+    },
+    {
+      "find": "so as*to form a cup",
+      "replace": "so as to form a cup"
+    },
+    {
+      "find": "who was to receive it } They",
+      "replace": "who was to receive it ? They"
+    },
+    {
+      "find": "how far distaqt thpir ancestors",
+      "replace": "how far distant their ancestors"
+    },
+    {
+      "find": "among the|n replied fhat",
+      "replace": "among them replied that"
+    },
+    {
+      "find": "vouch-* safed any information",
+      "replace": "vouchsafed any information"
+    },
+    {
+      "find": "with fa\\’our.",
+      "replace": "with favour."
+    },
+    {
+      "find": "Pilibhit, m theUnited Provinces",
+      "replace": "Pilibhit, in the United Provinces"
+    },
+    {
+      "find": "known as N5nakniata,",
+      "replace": "known as Nanakmata,"
+    },
+    {
+      "find": "the dealer with Thee}",
+      "replace": "the dealer with Thee."
+    },
+    {
+      "find": "such •work shall not",
+      "replace": "such work shall not"
+    },
+    {
+      "find": "gazed on the Ptnd\\",
+      "replace": "gazed on the Pind,"
+    },
+    {
+      "find": "come back, 0 monarch.",
+      "replace": "come back, O monarch."
+    },
+    {
+      "find": "Sidh and w<>rk miracles",
+      "replace": "Sidh and work miracles"
+    },
+    {
+      "find": "eating ai\\d drinking,",
+      "replace": "eating and drinking,"
+    },
+    {
+      "find": "dwell in Thy name.* This bird",
+      "replace": "dwell in Thy name.’ This bird"
+    },
+    {
+      "find": "known tinder the names chatrik",
+      "replace": "known under the names chatrik"
+    },
+    {
+      "find": "a heap of dus >",
+      "replace": "a heap of dust."
+    },
+    {
+      "find": "presents upon 1hem.",
+      "replace": "presents upon them."
+    },
+    {
+      "find": "wHat can he see in a dark night",
+      "replace": "what can he see in a dark night"
+    },
+    {
+      "find": "If he had com||With",
+      "replace": "If he had come with"
+    },
+    {
+      "find": "an island in th» ocean",
+      "replace": "an island in the ocean"
+    },
+    {
+      "find": "the field xs ruined.",
+      "replace": "the field is ruined."
+    },
+    {
+      "find": "there th Guru composed",
+      "replace": "there the Guru composed"
+    },
+    {
+      "find": "and §aid he had grown",
+      "replace": "and said he had grown"
+    },
+    {
+      "find": "pleased •with nothing else.",
+      "replace": "pleased with nothing else."
+    },
+    {
+      "find": "her Beloved is aL.oad;",
+      "replace": "her Beloved is abroad;"
+    },
+    {
+      "find": "killed |Mth it acceptable",
+      "replace": "killed with it acceptable"
+    },
+    {
+      "find": "raised hig?’ i|€|p in amazement",
+      "replace": "raised his head in amazement"
+    },
+    {
+      "find": "Thoti h Seen God, and art dear to Him. God hath been very kitid to me in that I have met thee.",
+      "replace": "Thou hast seen God, and art dear to Him. God hath been very kind to me in that I have met thee."
+    },
+    {
+      "find": "those who ate so beloved",
+      "replace": "those who are so beloved"
+    },
+    {
+      "find": "names to things/y",
+      "replace": "names to things."
+    },
+    {
+      "find": "beheld Hts mirA with delight.",
+      "replace": "beheld His work with delight."
+    },
+    {
+      "find": "with a word.*",
+      "replace": "with a word."
+    },
+    {
+      "find": "Sanyasi aske*d him",
+      "replace": "Sanyasi asked him"
+    },
+    {
+      "find": "further wJImed towards the leper",
+      "replace": "further walked towards the leper"
+    },
+    {
+      "find": "He als9 devastated",
+      "replace": "He also devastated"
+    },
+    {
+      "find": "Or might I say conlrarious,",
+      "replace": "Or might I say contrarious,"
+    },
+    {
+      "find": "Milton, Sainsofi Agomsies.",
+      "replace": "Milton, Samson Agonistes."
+    },
+    {
+      "find": "so do 7nen stay in this world.",
+      "replace": "so do men stay in this world."
+    },
+    {
+      "find": "meant tilPMardana reached",
+      "replace": "meant till Mardana reached"
+    },
+    {
+      "find": "even your enemies* hatred",
+      "replace": "even your enemies’ hatred"
+    },
+    {
+      "find": "prodigious sad -He and be driven",
+      "replace": "prodigious saddle and be driven"
+    },
+    {
+      "find": "lie in wait for the souL",
+      "replace": "lie in wait for the soul."
+    },
+    {
+      "find": "non-avaricious are hol} ;",
+      "replace": "non-avaricious are holy ;"
+    },
+    {
+      "find": "Nasihat Nama’*",
+      "replace": "Nasihat Nama’"
+    },
+    {
+      "find": "light is ’ >lended with God’s.",
+      "replace": "light is blended with God’s."
+    },
+    {
+      "find": "human acts. £ Nanak,",
+      "replace": "human acts. Nanak,"
+    },
+    {
+      "find": "sought th%, shelter of His feet",
+      "replace": "sought the shelter of His feet"
+    },
+    {
+      "find": "are delightful, •",
+      "replace": "are delightful."
+    },
+    {
+      "find": "love is estaWished with God.",
+      "replace": "love is established with God."
+    },
+    {
+      "find": "‘Say how catf* sleep and appetite",
+      "replace": "‘Say how can sleep and appetite"
+    },
+    {
+      "find": "meet the Lor<f when He",
+      "replace": "meet the Lord when He"
+    },
+    {
+      "find": "ripeneth is sweet. #",
+      "replace": "ripeneth is sweet."
+    },
+    {
+      "find": "moistiffe of the forest",
+      "replace": "moisture of the forest"
+    },
+    {
+      "find": "sorrdW fleetii away.",
+      "replace": "sorrow fleeth away."
+    },
+    {
+      "find": "my soul and l||riy ;",
+      "replace": "my soul and body ;"
+    },
+    {
+      "find": "I %iade Thine attributes",
+      "replace": "I made Thine attributes"
+    },
+    {
+      "find": "by Saido ~and Gheho",
+      "replace": "by Saido and Gheho"
+    },
+    {
+      "find": "called sandal. •",
+      "replace": "called sandal."
+    },
+    {
+      "find": "pretend que ce nom fut donn k ce prophbte k cause qu'il",
+      "replace": "prétend que ce nom fut donné à ce prophète à cause qu'il"
+    },
+    {
+      "find": "depuis qu'il eut b(i de Teau de la Fontaine. Plusicurs",
+      "replace": "depuis qu'il eut bu de l'eau de la Fontaine. Plusieurs"
+    },
+    {
+      "find": "le prophbte £lie,",
+      "replace": "le prophète Élie,"
+    },
+    {
+      "find": "fruit de Parbre de vie, qu’£ lie",
+      "replace": "fruit de l'arbre de vie, qu'Élie"
+    },
+    {
+      "find": "dignity of deliverance}",
+      "replace": "dignity of deliverance."
+    },
+    {
+      "find": "hands are smeated with ashes",
+      "replace": "hands are smeared with ashes"
+    },
+    {
+      "find": "The5 i poil the occupations",
+      "replace": "They spoil the occupations"
+    },
+    {
+      "find": "if he v ere Gorakhnath.",
+      "replace": "if he were Gorakhnath."
+    },
+    {
+      "find": "composed thePransangali,",
+      "replace": "composed the Pransangali,"
+    },
+    {
+      "find": "the profitsS le Word.",
+      "replace": "the profitable Word."
+    },
+    {
+      "find": "and 6vil inclinations depart",
+      "replace": "and evil inclinations depart"
+    },
+    {
+      "find": "That is, •who performs",
+      "replace": "That is, who performs"
+    },
+    {
+      "find": "Nanak saitl is a Bairagi.",
+      "replace": "Nanak saith is a Bairagi."
+    },
+    {
+      "find": "naught hut God*s unequalled order.",
+      "replace": "naught but God’s unequalled order."
+    },
+    {
+      "find": "from the \\ ealth he had amassed",
+      "replace": "from the wealth he had amassed"
+    },
+    {
+      "find": "order shall I dej)art.",
+      "replace": "order shall I depart."
+    },
+    {
+      "find": "were astonisheS nd saluted",
+      "replace": "were astonished and saluted"
+    },
+    {
+      "find": "Qazis and the MuUas crowded",
+      "replace": "Qazis and the Mullas crowded"
+    },
+    {
+      "find": "Nbn intendesti ancora,",
+      "replace": "Non intendesti ancora,"
+    },
+    {
+      "find": "Dimmi dov’ ei non",
+      "replace": "Dimmi dov’ ei non è."
+    },
+    {
+      "find": "Since thou khowest God",
+      "replace": "Since thou knowest God"
+    },
+    {
+      "find": "kurah par shad * (sacred food).",
+      "replace": "karah parshad (sacred food)."
+    },
+    {
+      "find": "he smd, ‘ This is a very",
+      "replace": "he said, ‘This is a very"
+    },
+    {
+      "find": "unborn, seif-existent, great,",
+      "replace": "unborn, self-existent, great,"
+    },
+    {
+      "find": "in her father’s liouse,",
+      "replace": "in her father’s house,"
+    },
+    {
+      "find": "since been wa|Jied away by the river",
+      "replace": "since been washed away by the river"
+    },
+    {
+      "find": "that ther% was but one God",
+      "replace": "that there was but one God"
+    },
+    {
+      "find": "three legs which rehgion had lost",
+      "replace": "three legs which religion had lost"
+    },
+    {
+      "find": "devotion, n,nd consequently",
+      "replace": "devotion, and consequently"
+    },
+    {
+      "find": "The six schopls of philosophy",
+      "replace": "The six schools of philosophy"
+    },
+    {
+      "find": "are tl iiGuru’s Sikhs recognized.",
+      "replace": "are the Guru’s Sikhs recognized."
+    }
+  ]
+}
