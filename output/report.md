@@ -5,21 +5,21 @@ Generated: 2026-12-20T13:26:15Z
 ## Headline
 
 - items extracted: **5789** (matchable: 5771)
-- items linked to SGGS: **4858** (84.2% of matchable)
-- items linked to other sources: **77**
-- located overall: **4935** (85.5% of matchable)
+- items linked to SGGS: **4758** (82.4% of matchable)
+- items linked to other sources: **226**
+- located overall: **4984** (86.4% of matchable)
 - external quotes (excluded): **18**
-- unresolved (not_located + ambiguous): **836**
+- unresolved (not_located + ambiguous): **787**
 
 ## Status distribution
 
 | status | items | % |
 |---|---|---|
-| matched_full | 4029 | 69.6% |
-| matched_partial | 770 | 13.3% |
-| not_located | 634 | 11.0% |
-| ambiguous | 202 | 3.5% |
-| other_source | 77 | 1.3% |
+| matched_full | 4034 | 69.7% |
+| matched_partial | 665 | 11.5% |
+| not_located | 669 | 11.6% |
+| ambiguous | 118 | 2.0% |
+| other_source | 226 | 3.9% |
 | matched_duplicate | 59 | 1.0% |
 | external_quote | 18 | 0.3% |
 
@@ -36,7 +36,7 @@ Generated: 2026-12-20T13:26:15Z
 | section | items | matched_full | matched_partial | matched_duplicate | other_source | ambiguous | not_located | external_quote |
 |---|---|---|---|---|---|---|---|---|
 | intro | 272 | 26 | 46 | 0 | 0 | 39 | 155 | 6 |
-| life | 2167 | 1334 | 316 | 56 | 77 | 84 | 288 | 12 |
+| life | 2167 | 1339 | 211 | 56 | 226 | 0 | 323 | 12 |
 | japji | 409 | 368 | 27 | 1 | 0 | 7 | 6 | 0 |
 | asa_ki_war | 505 | 489 | 5 | 0 | 0 | 2 | 9 | 0 |
 | rahiras | 126 | 119 | 2 | 1 | 0 | 0 | 4 | 0 |
@@ -111,10 +111,11 @@ Generated: 2026-12-20T13:26:15Z
 
 ## Other sources
 
-| source | candidate items |
+| source | items |
 |---|---|
-| Sri Dasam Granth | 2 |
-| Vaaran Bhai Gurdas Ji | 1 |
+| Janamsakhi tradition (extra-canonical) | 213 |
+| Vaaran Bhai Gurdas Ji | 12 |
+| Attributed to Bhagat Kabir (Janamsakhi Mecca episode) | 1 |
 
 ## Method mix
 
