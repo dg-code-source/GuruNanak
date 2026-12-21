@@ -1260,6 +1260,26 @@
     {
       "find": "■ Why should we worship",
       "replace": "Why should we worship"
+    },
+    {
+      "find": "Milton, Samson Agonistes. No one can kill him",
+      "replace": "No one can kill him"
+    },
+    {
+      "find": "difficult to cross over. J Man's body.",
+      "replace": "difficult to cross over. Man's body."
+    },
+    {
+      "find": "wear a blanket instead j",
+      "replace": "wear a blanket instead ;"
+    },
+    {
+      "find": "captivate the Spouse ? * Why tear",
+      "replace": "captivate the Spouse ? Why tear"
+    },
+    {
+      "find": "tear thy coat, NSnak, and why wear a blanket ?",
+      "replace": "tear thy coat, Nanak, and why wear a blanket ?"
     }
   ]
 }
