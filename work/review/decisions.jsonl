@@ -1,3 +1,199 @@
+{"item_id": "V1.asa.main.0124", "decision": "not_located", "confidence": "high", "note": "Asa Ki War audit: Footnote about Jogis closing eyes (not A0930-044)."}
+{"item_id": "V1.asa.main.0154", "decision": "matched_full", "confidence": "high", "line_ids": ["A0466-037", "A0466-038"], "note": "Asa Ki War audit: Ang 466 337 (A0466-037/038; replaced false Kabir A1161-012)."}
+{"item_id": "V1.asa.main.0155", "decision": "matched_full", "confidence": "high", "line_ids": ["A0466-039"], "note": "Asa Ki War audit: Ang 466 337 (A0466-039; replaced false M5 A0255-013)."}
+{"item_id": "V1.asa.main.0182", "decision": "matched_full", "confidence": "high", "line_ids": ["A0467-020"], "note": "Asa Ki War audit: Ang 467 6BM (A0467-020)."}
+{"item_id": "V1.asa.main.0276", "decision": "matched_full", "confidence": "high", "line_ids": ["A0469-030"], "note": "Asa Ki War audit: Ang 469 BC5 Guru Angad Dev Ji M2 (A0469-030)."}
+{"item_id": "V1.asa.main.0374", "decision": "matched_full", "confidence": "high", "line_ids": ["A0472-009", "A0472-010"], "note": "Asa Ki War audit: Ang 472 5V5 (A0472-009/010; replaced false M5 A0279-051)."}
+{"item_id": "V1.hymns.rag_asa_ashtapadi.0042", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Editorial hymn lead-in fragment ('The following was addressed to a hypocritical')."}
+{"item_id": "V1.hymns.rag_asa_ashtapadi.0055", "decision": "matched_full", "confidence": "high", "line_ids": ["A0415-021"], "note": "Hymns audit: Raag Aasaa M1 Ang 415 2EE (A0415-021; 'hounded by death')."}
+{"item_id": "V1.hymns.rag_asa_chhant.0001", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Editorial hymn lead-in prose (Bhai Budha & Mula)."}
+{"item_id": "V1.hymns.rag_asa_chhant.0010", "decision": "matched_full", "confidence": "high", "line_ids": ["A0436-007"], "note": "Hymns audit: Raag Aasaa M1 Ang 436 31R (A0436-007; 'Imbued with the Love of God, I pray')."}
+{"item_id": "V1.hymns.rag_asa_chhant.0020", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_asa_chhant.0034", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_asa_chhant.0038", "decision": "matched_full", "confidence": "high", "line_ids": ["A0439-020"], "note": "Hymns audit: Raag Aasaa M1 Ang 439 81X (A0439-020; 'weep and wail loudly in the end')."}
+{"item_id": "V1.hymns.rag_asa_chhant.0042", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_asa_chhant.0058", "decision": "matched_partial", "confidence": "medium", "line_ids": ["A0354-030"], "note": "Hymns audit: Parallel to Raag Aasaa M1 Ang 354 VRX (A0354-030; 'Night and day blind... Light')."}
+{"item_id": "V1.hymns.rag_asa_chhant.0059", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_bhairo.0001", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_bhairo.0016", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0039", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0052", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0065", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0069", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Editorial commentary (Krishan / Hercules footnote), not a verse."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0072", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0074", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Editorial hymn lead-in prose."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0075", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0101", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0112", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0122", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Editorial hymn lead-in prose ('The following was addressed to a pandit...')."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0130", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0153", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0162", "decision": "matched_partial", "confidence": "medium", "line_ids": ["A0357-003"], "note": "Hymns audit: Parallel to Raag Aasaa M1 Ang 357 D9S (A0357-003; 'How do I know what will happen, O mother?')."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0165", "decision": "matched_partial", "confidence": "medium", "line_ids": ["A0990-038"], "note": "Hymns audit: Parallel to Raag Maaroo M1 Ang 990 FL8 (A0990-038; 'lost my youth; regret and repent')."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0184", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0185", "decision": "matched_partial", "confidence": "medium", "line_ids": ["A0357-031"], "note": "Hymns audit: Parallel to Raag Aasaa M1 Ang 357 776 (A0357-031; 'evil-mindedness is destroyed')."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0195", "decision": "matched_full", "confidence": "high", "line_ids": ["A0358-010"], "note": "Hymns audit: Raag Aasaa M1 Ang 358 683 (A0358-010; Shastars & Pandits reading Purans)."}
+{"item_id": "V1.hymns.rag_gauri_chhant.0208", "decision": "matched_partial", "confidence": "medium", "line_ids": ["A0019-017"], "note": "Hymns audit: Parallel to Siree Raag M1 Ang 19 N2F (A0019-017; 'five senses weep and wail')."}
+{"item_id": "V1.hymns.rag_gujari_ashtapadi.0025", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Editorial rag heading ('Bihagre ki War')."}
+{"item_id": "V1.hymns.rag_gujari_ashtapadi.0028", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gujari_ashtapadi.0031", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Editorial hymn lead-in prose."}
+{"item_id": "V1.hymns.rag_gujari_ashtapadi.0033", "decision": "matched_full", "confidence": "high", "line_ids": ["A0557-026"], "note": "Hymns audit: Raag Vadhans M1 Ang 557 NG8 (A0557-026; 'I take pride in You')."}
+{"item_id": "V1.hymns.rag_gujari_ashtapadi.0035", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_gujari_ashtapadi.0039", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_majh_ki_war.0263", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_majh_ki_war.0270", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_majh_ki_war.0300", "decision": "matched_partial", "confidence": "medium", "line_ids": ["A0155-017"], "note": "Hymns audit: Paraphrase parallel to Raag Gauree M1 Ang 155 ALR (A0155-017; Great Merchant / petty dealer)."}
+{"item_id": "V1.hymns.rag_majh_ki_war.0307", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_majh_ki_war.0308", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_majh_ki_war.0309", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_majh_ki_war.0320", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_majh_ki_war.0321", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_majh_ki_war.0324", "decision": "matched_full", "confidence": "high", "line_ids": ["A0156-034"], "note": "Hymns audit: Raag Gauree M1 Ang 156 32H (A0156-034; precious jewel vs shell/kauri)."}
+{"item_id": "V1.hymns.rag_malar_ki_war.0030", "decision": "matched_full", "confidence": "high", "line_ids": ["A1332-007"], "note": "Hymns audit: Raag Prabhaatee M1 Ang 1332 XSC (A1332-007; Yogis, Kaprias, plucked-head Jains)."}
+{"item_id": "V1.hymns.rag_maru_ki_war_i.0018", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Explanatory footnote ('Explained to be the love of God...'), not a verse."}
+{"item_id": "V1.hymns.rag_ramkali_ki_war_i.0058", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_ramkali_ki_war_i.0072", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_ramkali_ki_war_i.0079", "decision": "matched_partial", "confidence": "medium", "line_ids": ["A0143-026"], "note": "Hymns audit: Parallel to Raag Maajh M1 Ang 143 5TV (A0143-026; 'husband leaves his wife')."}
+{"item_id": "V1.hymns.rag_ramkali_ki_war_i.0083", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_ramkali_ki_war_i.0085", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_ramkali_ki_war_i.0117", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_sarang_ki_war.0051", "decision": "matched_full", "confidence": "high", "line_ids": ["A1245-045"], "note": "Hymns audit: Raag Saarang M1 Ang 1245 CA4 (A1245-045; 'calls himself a guru... goes around begging')."}
+{"item_id": "V1.hymns.rag_sarang_ki_war.0060", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_sorath_ashtapadi.0074", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_sorath_ashtapadi.0080", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_sorath_ashtapadi.0084", "decision": "matched_full", "confidence": "high", "line_ids": ["A0662-012"], "note": "Hymns audit: Raag Dhanaasree M1 Ang 662 LX8 (A0662-012; 'If a thief praises someone')."}
+{"item_id": "V1.hymns.rag_sorath_ashtapadi.0086", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_sorath_ashtapadi.0087", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_sorath_ashtapadi.0090", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_sorath_ashtapadi.0108", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_sri_rag.0050", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Editorial lead-in + footnote (false M5 A0263-043 partial cleared)."}
+{"item_id": "V1.hymns.rag_sri_rag.0167", "decision": "matched_full", "confidence": "high", "line_ids": ["A0059-025"], "note": "Hymns audit: Siree Raag M1 Ang 59 EN1 (A0059-025; 'True Guru is the only boat')."}
+{"item_id": "V1.hymns.rag_sri_rag.0264", "decision": "matched_partial", "confidence": "medium", "line_ids": ["A0058-007"], "note": "Hymns audit: Parallel to Siree Raag M1 Ang 58 3Q1 (A0058-007; 'Without the True Guru, the Name is not obtained')."}
+{"item_id": "V1.hymns.rag_suhi_ki_war.0067", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_suhi_ki_war.0075", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_suhi_ki_war.0076", "decision": "matched_full", "confidence": "high", "line_ids": ["A0840-009"], "note": "Hymns audit: Raag Bilaaval M1 Ang 840 D8X (A0840-009; 'world is just like this thread')."}
+{"item_id": "V1.hymns.rag_wadhans_ki_war.0013", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_wadhans_ki_war.0059", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.hymns.rag_wadhans_ki_war.0062", "decision": "not_located", "confidence": "high", "note": "Hymns audit: Ambiguous unaligned line (cleared from ambiguous; awaiting local shabados.sqlite DP re-alignment)."}
+{"item_id": "V1.intro.ch01.0003", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch01.0010", "decision": "matched_full", "confidence": "high", "line_ids": ["A1281-013"], "note": "Intro audit: Raag Malaar M3 Ang 1281 FMZ (A1281-013), between ch01.0009 (A1281-012) and ch01.0011 (A1281-014)."}
+{"item_id": "V1.intro.ch01.0019", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch01.0025", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch01.0026", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch01.0032", "decision": "matched_full", "confidence": "high", "line_ids": ["A0466-029"], "note": "Intro audit: Asa Ki War M1 Ang 466 337 (A0466-029)."}
+{"item_id": "V1.intro.ch01.0033", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch01.0052", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch02.0002", "decision": "matched_full", "confidence": "high", "line_ids": ["A0290-053"], "note": "Intro audit: Sukhmani M5 Ang 290 (A0290-053)."}
+{"item_id": "V1.intro.ch02.0003", "decision": "matched_full", "confidence": "high", "line_ids": ["A0419-019"], "note": "Intro audit: Raag Aasaa M1 Ang 419 NPA (A0419-019)."}
+{"item_id": "V1.intro.ch02.0004", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch02.0008", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch02.0009", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch02.0011", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch02.0012", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch02.0013", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch02.0019", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch03.0002", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Alfred Tennyson, In Memoriam A.H.H. (1849)"}
+{"item_id": "V1.intro.ch03.0003", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Alfred Tennyson, In Memoriam A.H.H. (1849)"}
+{"item_id": "V1.intro.ch03.0005", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Samuel Taylor Coleridge, Piccolomini (trans. Schiller)"}
+{"item_id": "V1.intro.ch03.0006", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Samuel Taylor Coleridge, Piccolomini (trans. Schiller)"}
+{"item_id": "V1.intro.ch03.0007", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Samuel Taylor Coleridge, Piccolomini (trans. Schiller)"}
+{"item_id": "V1.intro.ch03.0013", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0009", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0011", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Aeschylus, Prometheus Bound 49–50 (Greek)"}
+{"item_id": "V1.intro.ch04.0015", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0016", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0017", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0018", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0020", "decision": "matched_full", "confidence": "high", "line_ids": ["A1035-023"], "note": "Intro audit: Maru Solhe M1 Ang 1035 7MZ (A1035-023; 'For endless eons, there was only utter darkness')."}
+{"item_id": "V1.intro.ch04.0021", "decision": "matched_full", "confidence": "high", "line_ids": ["A1035-024"], "note": "Intro audit: Maru Solhe M1 Ang 1035 7MZ (A1035-024; immediately before ch04.0022 A1035-025)."}
+{"item_id": "V1.intro.ch04.0039", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0040", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0041", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0043", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch04.0047", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Bible, Jeremiah 23:24"}
+{"item_id": "V1.intro.ch04.0048", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Bible, Acts 17:28 (St. Paul)"}
+{"item_id": "V1.intro.ch04.0049", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Virgil, Aeneid VI.726"}
+{"item_id": "V1.intro.ch04.0050", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Virgil, Aeneid VI.727"}
+{"item_id": "V1.intro.ch04.0054", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Abraham Cowley"}
+{"item_id": "V1.intro.ch04.0055", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Alexander Pope, Essay on Man I.267"}
+{"item_id": "V1.intro.ch04.0056", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Alexander Pope, Essay on Man I.268"}
+{"item_id": "V1.intro.ch04.0057", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Baruch Spinoza, Epistola 73"}
+{"item_id": "V1.intro.ch04.0061", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Pietro Metastasio"}
+{"item_id": "V1.intro.ch04.0062", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch05.0004", "decision": "other_source", "confidence": "medium", "other_source": {"source": "Sikh devotional verse (Macauliffe paraphrase)", "ref": "Introduction Ch. 5 — Nirvana hymn", "text": "My soul, seek shelter in God’s holy name ;"}, "note": "Intro audit: Rhymed verse paraphrase (not matched to SGGS M9 A0901-036)."}
+{"item_id": "V1.intro.ch05.0005", "decision": "other_source", "confidence": "medium", "other_source": {"source": "Sikh devotional verse (Macauliffe paraphrase)", "ref": "Introduction Ch. 5 — Nirvana hymn", "text": "Pondering on this should’st thou all thought emplo /."}, "note": "Intro audit: Rhymed verse paraphrase."}
+{"item_id": "V1.intro.ch05.0006", "decision": "other_source", "confidence": "medium", "other_source": {"source": "Sikh devotional verse (Macauliffe paraphrase)", "ref": "Introduction Ch. 5 — Nirvana hymn", "text": "No more thou’lt grieve, hemmed in Dy mortal frame,"}, "note": "Intro audit: Rhymed verse paraphrase."}
+{"item_id": "V1.intro.ch05.0007", "decision": "other_source", "confidence": "medium", "other_source": {"source": "Sikh devotional verse (Macauliffe paraphrase)", "ref": "Introduction Ch. 5 — Nirvana hymn", "text": "But gain in God Nir\\'ana’s final joy."}, "note": "Intro audit: Rhymed verse paraphrase."}
+{"item_id": "V1.intro.ch05.0011", "decision": "matched_full", "confidence": "high", "line_ids": ["A0278-012"], "note": "Intro audit: Sukhmani M5 Ang 278 W3K (A0278-012 verse continuation)."}
+{"item_id": "V1.intro.ch05.0013", "decision": "matched_full", "confidence": "high", "line_ids": ["A0278-013"], "note": "Intro audit: Sukhmani M5 Ang 278 W3K (A0278-013 verse continuation)."}
+{"item_id": "V1.intro.ch05.0019", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch05.0023", "decision": "external_quote", "confidence": "high", "note": "Intro audit: William Wordsworth, Intimations Ode (1807)"}
+{"item_id": "V1.intro.ch05.0024", "decision": "external_quote", "confidence": "high", "note": "Intro audit: William Wordsworth, Intimations Ode (1807)"}
+{"item_id": "V1.intro.ch05.0025", "decision": "external_quote", "confidence": "high", "note": "Intro audit: William Wordsworth, Intimations Ode (1807)"}
+{"item_id": "V1.intro.ch05.0027", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Literary verse quotation (reincarnation)"}
+{"item_id": "V1.intro.ch05.0028", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Literary verse quotation (reincarnation)"}
+{"item_id": "V1.intro.ch05.0031", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Literary verse quotation (reincarnation)"}
+{"item_id": "V1.intro.ch05.0032", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch05.0033", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch05.0034", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch05.0036", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch05.0038", "decision": "external_quote", "confidence": "high", "note": "Intro audit: John Milton, Paradise Lost III.3–4"}
+{"item_id": "V1.intro.ch05.0039", "decision": "external_quote", "confidence": "high", "note": "Intro audit: John Milton, Paradise Lost III.4–5"}
+{"item_id": "V1.intro.ch05.0040", "decision": "external_quote", "confidence": "high", "note": "Intro audit: John Milton, Paradise Lost III.6"}
+{"item_id": "V1.intro.ch05.0042", "decision": "external_quote", "confidence": "high", "note": "Intro audit: Poetic quotation (soul returning to God)"}
+{"item_id": "V1.intro.ch05.0043", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch05.0044", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch05.0046", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch06.0004", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch06.0005", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch06.0008", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0009", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0012", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0013", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0020", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0027", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0034", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0042", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0045", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0050", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0052", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0054", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0055", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.intro.ch07.0058", "decision": "not_located", "confidence": "high", "note": "Intro audit: Historical prose, footnote, or running header (not a canonical SGGS verse)."}
+{"item_id": "V1.japji.main.0037", "decision": "matched_full", "confidence": "high", "line_ids": ["A0001-018"], "note": "Japji audit: Pauri 3 (A0001-018)."}
+{"item_id": "V1.japji.main.0040", "decision": "matched_full", "confidence": "high", "line_ids": ["A0001-021"], "note": "Japji audit: Pauri 3 (A0001-021)."}
+{"item_id": "V1.japji.main.0041", "decision": "matched_full", "confidence": "high", "line_ids": ["A0001-022"], "note": "Japji audit: Pauri 3 (A0001-022)."}
+{"item_id": "V1.japji.main.0042", "decision": "matched_full", "confidence": "high", "line_ids": ["A0001-023"], "note": "Japji audit: Pauri 3 (A0001-023)."}
+{"item_id": "V1.japji.main.0053", "decision": "matched_full", "confidence": "high", "line_ids": ["A0002-021"], "note": "Japji audit: Pauri 5 (A0002-021)."}
+{"item_id": "V1.japji.main.0068", "decision": "matched_full", "confidence": "high", "line_ids": ["A0002-022"], "note": "Japji audit: Pauri 5 footnote paraphrase (A0002-022)."}
+{"item_id": "V1.japji.main.0069", "decision": "matched_full", "confidence": "high", "line_ids": ["A0002-022"], "note": "Japji audit: Pauri 5 footnote (A0002-022)."}
+{"item_id": "V1.japji.main.0071", "decision": "other_source", "confidence": "medium", "other_source": {"source": "Dasam Granth", "ref": "Chandi di Var, Pauri 1 (Japji Pauri 5 footnote)", "text": "Khanda prithme sdj ke Jin sab sansdr updiya —"}, "note": "Japji audit: Opening line of Guru Gobind Singh Ji's Chandi di Var ('Khanda prithme saj ke')."}
+{"item_id": "V1.japji.main.0072", "decision": "other_source", "confidence": "medium", "other_source": {"source": "Dasam Granth", "ref": "Chandi di Var, Pauri 1 (Japji Pauri 5 footnote)", "text": "God first created the sword, the emblem of Death, and then the world."}, "note": "Japji audit: Translation of Chandi di Var opening line ('God first created the sword')."}
+{"item_id": "V1.japji.main.0149", "decision": "matched_full", "confidence": "high", "line_ids": ["A0004-001"], "note": "Japji audit: Pauri 17 (A0004-001)."}
+{"item_id": "V1.japji.main.0168", "decision": "matched_full", "confidence": "high", "line_ids": ["A0004-021", "A0004-022"], "note": "Japji audit: Pauri 19 (A0004-021/022)."}
+{"item_id": "V1.japji.main.0189", "decision": "matched_full", "confidence": "high", "line_ids": ["A0004-047"], "note": "Japji audit: Pauri 21 (A0004-047)."}
+{"item_id": "V1.japji.main.0190", "decision": "matched_full", "confidence": "high", "line_ids": ["A0004-048"], "note": "Japji audit: Pauri 21 (A0004-048)."}
+{"item_id": "V1.japji.main.0284", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-015"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-015)."}
+{"item_id": "V1.japji.main.0286", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-016"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-016)."}
+{"item_id": "V1.japji.main.0288", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-017"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-017, Dharamraj)."}
+{"item_id": "V1.japji.main.0289", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-018"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-018, Chitr & Gupt)."}
+{"item_id": "V1.japji.main.0290", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-019"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-019)."}
+{"item_id": "V1.japji.main.0292", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-021"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-021)."}
+{"item_id": "V1.japji.main.0304", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-022"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-022)."}
+{"item_id": "V1.japji.main.0305", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-023"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-023)."}
+{"item_id": "V1.japji.main.0307", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-024"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-024)."}
+{"item_id": "V1.japji.main.0309", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-025"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-025)."}
+{"item_id": "V1.japji.main.0310", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-025"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-025)."}
+{"item_id": "V1.japji.main.0311", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-026"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-026)."}
+{"item_id": "V1.japji.main.0312", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-026"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-026)."}
+{"item_id": "V1.japji.main.0313", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-027"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-027)."}
+{"item_id": "V1.japji.main.0314", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-027"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-027)."}
+{"item_id": "V1.japji.main.0315", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-028"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-028)."}
+{"item_id": "V1.japji.main.0316", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-028"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-028)."}
+{"item_id": "V1.japji.main.0317", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-029"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-029)."}
+{"item_id": "V1.japji.main.0318", "decision": "matched_full", "confidence": "high", "line_ids": ["A0006-029"], "note": "Japji audit: Pauri 27 So Dar rhymed translation (A0006-029)."}
+{"item_id": "V1.japji.main.0378", "decision": "matched_full", "confidence": "high", "line_ids": ["A0008-006"], "note": "Japji audit: Pauri 36 Saram Khand (A0008-006)."}
+{"item_id": "V1.japji.main.0391", "decision": "matched_full", "confidence": "high", "line_ids": ["A0008-020", "A0008-021"], "note": "Japji audit: Pauri 37 Sach Khand (A0008-020/021)."}
 {"item_id": "V1.life.ch01.0001", "decision": "not_located", "confidence": "high", "note": "Phase 3 audit: Macauliffe narrative prose / biographical paragraph (not a missing scripture verse)."}
 {"item_id": "V1.life.ch01.0002", "decision": "not_located", "confidence": "high", "note": "Phase 3 audit: Macauliffe narrative prose / biographical paragraph (not a missing scripture verse)."}
 {"item_id": "V1.life.ch01.0003", "decision": "not_located", "confidence": "high", "note": "Phase 3 audit: Macauliffe narrative prose / biographical paragraph (not a missing scripture verse)."}
@@ -630,3 +826,8 @@
 {"item_id": "V1.life.ch17.0052", "decision": "other_source", "confidence": "high", "other_source": {"source": "Vaaran Bhai Gurdas Ji", "ref": "Vaar 1, Pauri 27", "text": ". When Guru Nanak appeared, the fog of spiritual Ignorance dispersed, and light shone in the world,"}, "note": "Phase 4 audit: Bhai Gurdas Ji, Vaar 1, Pauri 27 — Satgur Nanak pragatia, mitti dhund jag chanan hoa."}
 {"item_id": "V1.life.ch17.0053", "decision": "other_source", "confidence": "high", "other_source": {"source": "Vaaran Bhai Gurdas Ji", "ref": "Vaar 1, Pauri 27", "text": "S*KH. I Q as when the sun rises the stars disappear and darkness fades away, or as when the lion roars in the forest the timid deer incontinently disappear. Wherever the Guru planted his foot, there was established a seat of worship. Every "}, "note": "Phase 4 audit: Bhai Gurdas Ji, Vaar 1, Pauri 27 — Sun dispels darkness; lion roars; dharamsals established."}
 {"item_id": "V1.life.ch17.0054", "decision": "other_source", "confidence": "medium", "other_source": {"source": "Vaaran Bhai Gurdas Ji", "ref": "Vaar 1, Pauris 23 & 27 (summary)", "text": "The four castes of the Hindus he reduced to one. Whether a Sikh had a caste or not, he was distinguished in the society of the holy. The six schopls of philosophy are like the six seasons of the year, but the sect of the Guru is the sun whi"}, "note": "Phase 4 audit: Bhai Gurdas Ji, Vaar 1, Pauris 23 & 27 (summary) — Four castes reduced to one; six schools like six seasons."}
+{"item_id": "V1.rahiras.main.0065", "decision": "matched_full", "confidence": "high", "line_ids": ["A1245-048"], "note": "Rahiras audit: Ang 1245 CA4 M1 (A1245-048; follows A1245-047)."}
+{"item_id": "V1.sloks.main.0032", "decision": "matched_full", "confidence": "high", "line_ids": ["A1411-020"], "note": "Additional Sloks audit: Ang 1411 6EE M1 (A1411-020)."}
+{"item_id": "V1.sloks.main.0051", "decision": "matched_full", "confidence": "high", "line_ids": ["A1411-042"], "note": "Additional Sloks audit: Ang 1411 6EE M1 (A1411-042; replaced false M4 A0977-022)."}
+{"item_id": "V1.sloks.main.0064", "decision": "matched_full", "confidence": "high", "line_ids": ["A1412-022"], "note": "Additional Sloks audit: Ang 1412 6EE M1 (A1412-022; follows A1412-021)."}
+{"item_id": "V1.sohila.main.0042", "decision": "matched_full", "confidence": "high", "line_ids": ["A0013-031"], "note": "Sohila audit: Ang 13 J0L M5 (A0013-031; closing line of Sohila)."}

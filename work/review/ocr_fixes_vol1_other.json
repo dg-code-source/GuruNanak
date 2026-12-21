@@ -1,0 +1,493 @@
+{
+  "scope": "intro & liturgical sections (display/projection only; original djvu.txt untouched)",
+  "fixes": [
+    {
+      "find": "When the worla is in distress",
+      "replace": "When the world is in distress"
+    },
+    {
+      "find": "Kamilu4 Tawdnkh",
+      "replace": "Kamil-ut-Tawarikh"
+    },
+    {
+      "find": "Elphinstone's Ju story of India",
+      "replace": "Elphinstone's History of India"
+    },
+    {
+      "find": "Outb-ul-Din Aibak (a.d. 1194--1210)",
+      "replace": "Qutb-ul-Din Aibak (A.D. 1194–1210)"
+    },
+    {
+      "find": "partl} owing",
+      "replace": "partly owing"
+    },
+    {
+      "find": "dispos ed to free thought",
+      "replace": "disposed to free thought"
+    },
+    {
+      "find": "belie ved that in tHisTio~was enc ouraged",
+      "replace": "believed that in this he was encouraged"
+    },
+    {
+      "find": "aros e a sect called vSatnarnis founded by Jagjivan DaspTTiative of Awadli_(Oude)",
+      "replace": "arose a sect called Satnamis founded by Jagjivan Das, a native of Awadh (Oude)"
+    },
+    {
+      "find": "theNirmalas andNihangs",
+      "replace": "the Nirmalas and Nihangs"
+    },
+    {
+      "find": "The Saliijdharis include tlie Udasis",
+      "replace": "The Sahijdharis include the Udasis"
+    },
+    {
+      "find": "agricuL ture",
+      "replace": "agriculture"
+    },
+    {
+      "find": "promises ol certain Sikhs m the time of Giiiu Gobind Singh",
+      "replace": "promises of certain Sikhs in the time of Guru Gobind Singh"
+    },
+    {
+      "find": "wliicli appear are ever Thine",
+      "replace": "which appear are ever Thine"
+    },
+    {
+      "find": "point to j religion of greater originality",
+      "replace": "point to a religion of greater originality"
+    },
+    {
+      "find": "At: avT e7ra)(0Tj ttAtjj; Ocolai KoipCLveiv, iXevOepos yap ovris ecrrl ttXtjv",
+      "replace": "Ἅπαντ᾽ ἐπαχθῆ πλὴν θεοῖσι κοιρανεῖν."
+    },
+    {
+      "find": "Zevs rot rd iravTa rwi S’ VTiepTepovy",
+      "replace": "ἐλεύθερος γὰρ οὔτις ἐστὶ πλὴν Διός."
+    },
+    {
+      "find": "primitive naan could form",
+      "replace": "primitive man could form"
+    },
+    {
+      "find": "moreovei, the belief",
+      "replace": "moreover, the belief"
+    },
+    {
+      "find": "at tlie same time",
+      "replace": "at the same time"
+    },
+    {
+      "find": "regarded with oquality as brothers",
+      "replace": "regarded with equality as brothers"
+    },
+    {
+      "find": "ne 'lier regions",
+      "replace": "nether regions"
+    },
+    {
+      "find": "tiie Destroyer Death",
+      "replace": "the Destroyer Death"
+    },
+    {
+      "find": "Hmuus, or birth c-r death",
+      "replace": "Hindus, or birth or death"
+    },
+    {
+      "find": "Then was net Brahma",
+      "replace": "Then was not Brahma"
+    },
+    {
+      "find": "No one existed out the One (-od.",
+      "replace": "No one existed but the One God."
+    },
+    {
+      "find": "love of Mcimmon.",
+      "replace": "love of Mammon."
+    },
+    {
+      "find": "emplo /.",
+      "replace": "employ."
+    },
+    {
+      "find": "hemmed in Dy mortal frame",
+      "replace": "hemmed in by mortal frame"
+    },
+    {
+      "find": "As water blends with v/ater, when Two stn ams",
+      "replace": "As water blends with water, when two streams"
+    },
+    {
+      "find": "The Tight of human life doth blend With God’s cele.sticd light.",
+      "replace": "The light of human life doth blend with God’s celestial light."
+    },
+    {
+      "find": "The wear}’ human soul",
+      "replace": "The weary human soul"
+    },
+    {
+      "find": "imagiimtion",
+      "replace": "imagination"
+    },
+    {
+      "find": "sE‘ep and a forgetting",
+      "replace": "sleep and a forgetting"
+    },
+    {
+      "find": "tread onct more familiar paths",
+      "replace": "tread once more familiar paths"
+    },
+    {
+      "find": "s\\ ent a life",
+      "replace": "spent a life"
+    },
+    {
+      "find": "Nir\\'ana’s final joy",
+      "replace": "Nirvana’s final joy"
+    },
+    {
+      "find": "Since (xod is light",
+      "replace": "Since God is light"
+    },
+    {
+      "find": "Dwelt from eternit} —",
+      "replace": "Dwelt from eternity —"
+    },
+    {
+      "find": "Ixviii THE SIKH RELIGIOxV",
+      "replace": "lxviii THE SIKH RELIGION"
+    },
+    {
+      "find": "cky of Lahore",
+      "replace": "city of Lahore"
+    },
+    {
+      "find": "(luru Nanak, the founder of tlie Sikh religion",
+      "replace": "Guru Nanak, the founder of the Sikh religion"
+    },
+    {
+      "find": "Main Singh was the youngest",
+      "replace": "Mani Singh was the youngest"
+    },
+    {
+      "find": "Granth Silhib",
+      "replace": "Granth Sahib"
+    },
+    {
+      "find": "thatiias been imparted",
+      "replace": "that has been imparted"
+    },
+    {
+      "find": "Ixxxii THE SIKH RELIGION",
+      "replace": "lxxxii THE SIKH RELIGION"
+    },
+    {
+      "find": "Ixxxviii THE SIKH RELIGION",
+      "replace": "lxxxviii THE SIKH RELIGION"
+    },
+    {
+      "find": "Memoirs of the A-postles",
+      "replace": "Memoirs of the Apostles"
+    },
+    {
+      "find": "in tFie Veds",
+      "replace": "in the Veds"
+    },
+    {
+      "find": "P'or the holy the Guru",
+      "replace": "For the holy the Guru"
+    },
+    {
+      "find": "S0DAR2",
+      "replace": "SO DAR"
+    },
+    {
+      "find": "so PURlfKH 1",
+      "replace": "SO PURAKH"
+    },
+    {
+      "find": "Withoutdivine knowledge manworrieth himself",
+      "replace": "Without divine knowledge man worrieth himself"
+    },
+    {
+      "find": "acceptable in Cod's court",
+      "replace": "acceptable in God's court"
+    },
+    {
+      "find": "not Ram hut God who did this",
+      "replace": "not Ram but God who did this"
+    },
+    {
+      "find": "The* body is frail",
+      "replace": "The body is frail"
+    },
+    {
+      "find": "t5U'anny",
+      "replace": "tyranny"
+    },
+    {
+      "find": "he 3 cml 5 liSTCd~ rTFie Hindu",
+      "replace": "he read and listened to the Hindu"
+    },
+    {
+      "find": "|X)ssession",
+      "replace": "possession"
+    },
+    {
+      "find": "ccesiioriTh ■cbffipassM e \"death of",
+      "replace": "accession, he compassed the death of"
+    },
+    {
+      "find": "as 1o which sect",
+      "replace": "as to which sect"
+    },
+    {
+      "find": "Zeik\\ and Vanina,",
+      "replace": "Zeus and Varuna,"
+    },
+    {
+      "find": "impi\\rted tlicir dews",
+      "replace": "imparted their views"
+    },
+    {
+      "find": "o( trine of P3 thagoras",
+      "replace": "doctrine of Pythagoras"
+    },
+    {
+      "find": "tra\\'eller",
+      "replace": "traveller"
+    },
+    {
+      "find": "so\\'ereigns",
+      "replace": "sovereigns"
+    },
+    {
+      "find": "\\'illage",
+      "replace": "village"
+    },
+    {
+      "find": "emplo3 ed",
+      "replace": "employed"
+    },
+    {
+      "find": "The\\' represented",
+      "replace": "They represented"
+    },
+    {
+      "find": "Parkash \\ in six",
+      "replace": "Parkash in six"
+    },
+    {
+      "find": "\\a)lume of 588",
+      "replace": "volume of 588"
+    },
+    {
+      "find": "\\'ast trouble",
+      "replace": "vast trouble"
+    },
+    {
+      "find": "\\'olume, which",
+      "replace": "volume, which"
+    },
+    {
+      "find": "\\mritsar,",
+      "replace": "Amritsar,"
+    },
+    {
+      "find": "\\11 the older",
+      "replace": "All the older"
+    },
+    {
+      "find": "Granth S|| iib mean",
+      "replace": "Granth Sahib mean"
+    },
+    {
+      "find": "expresse< |i gur parsddi",
+      "replace": "expressed, gur parsaadi"
+    },
+    {
+      "find": "'wordiisheard\\",
+      "replace": "word is heard;"
+    },
+    {
+      "find": "like thi$ \\ *",
+      "replace": "like this!"
+    },
+    {
+      "find": "by day. 2I8",
+      "replace": "by day."
+    },
+    {
+      "find": "also love. •",
+      "replace": "also love."
+    },
+    {
+      "find": "depart. (a\\ Treat",
+      "replace": "depart. Treat"
+    },
+    {
+      "find": "maki0i en demons.",
+      "replace": "make men demons."
+    },
+    {
+      "find": "exercised swa3\\",
+      "replace": "exercised sway"
+    },
+    {
+      "find": "Hindus\\ but if they",
+      "replace": "Hindus; but if they"
+    },
+    {
+      "find": "ye ar6 not",
+      "replace": "ye are not"
+    },
+    {
+      "find": "the world, •",
+      "replace": "the world,"
+    },
+    {
+      "find": "an<|(death.",
+      "replace": "and death."
+    },
+    {
+      "find": "mace. 26o The saints",
+      "replace": "mace. The saints"
+    },
+    {
+      "find": "While th6 pious",
+      "replace": "While the pious"
+    },
+    {
+      "find": "T1k)u pervadest",
+      "replace": "Thou pervadest"
+    },
+    {
+      "find": "\\ll creatures are",
+      "replace": "All creatures are"
+    },
+    {
+      "find": "f)i\\ane knowledge",
+      "replace": "Divine knowledge"
+    },
+    {
+      "find": "His name th\\' learning",
+      "replace": "His name thy learning"
+    },
+    {
+      "find": "\\ The heart.",
+      "replace": "The heart."
+    },
+    {
+      "find": "kusha i Poa cy?iosurotdes\\ used",
+      "replace": "kusha (Poa cynosuroides) used"
+    },
+    {
+      "find": "de\\'otion, and penance",
+      "replace": "devotion, and penance"
+    },
+    {
+      "find": "shall r(\\Klily obtain",
+      "replace": "shall readily obtain"
+    },
+    {
+      "find": "may be sa\\ ed.",
+      "replace": "may be saved."
+    },
+    {
+      "find": "singetli 3hy praises",
+      "replace": "singeth Thy praises"
+    },
+    {
+      "find": "ama;5cd and astonished",
+      "replace": "amazed and astonished"
+    },
+    {
+      "find": "r3eath’s myrmidons",
+      "replace": "Death’s myrmidons"
+    },
+    {
+      "find": "her Spous<\\ is delighted",
+      "replace": "her Spouse, is delighted"
+    },
+    {
+      "find": "weepetfi. ; ycj, even i\\m birds",
+      "replace": "weepeth; yea, even the birds"
+    },
+    {
+      "find": "Sanya:.;, or Jogi",
+      "replace": "Sanyasi, or Jogi"
+    },
+    {
+      "find": "God’s feet. •",
+      "replace": "God’s feet."
+    },
+    {
+      "find": "fit o\\ extreme",
+      "replace": "fit of extreme"
+    },
+    {
+      "find": "punished •Jit last",
+      "replace": "punished at last"
+    },
+    {
+      "find": "«1KH. , g God is known",
+      "replace": "God is known"
+    },
+    {
+      "find": "the b\\ me and praise",
+      "replace": "the blame and praise"
+    },
+    {
+      "find": "\\flien by the Guru",
+      "replace": "When by the Guru"
+    },
+    {
+      "find": "never depart. •",
+      "replace": "never depart."
+    },
+    {
+      "find": "glanccb which bind",
+      "replace": "glances which bind"
+    },
+    {
+      "find": "without Thec'",
+      "replace": "without Thee"
+    },
+    {
+      "find": "whicli parted",
+      "replace": "which parted"
+    },
+    {
+      "find": "thoii shalt forget",
+      "replace": "thou shalt forget"
+    },
+    {
+      "find": "His avour.",
+      "replace": "His favour."
+    },
+    {
+      "find": "Sustainer 0 the earth",
+      "replace": "Sustainer of the earth"
+    },
+    {
+      "find": "wealth of patienci ;",
+      "replace": "wealth of patience ;"
+    },
+    {
+      "find": "protect he child",
+      "replace": "protect the child"
+    },
+    {
+      "find": "de #tion : —",
+      "replace": "devotion : —"
+    },
+    {
+      "find": "God as the Gufu : —",
+      "replace": "God as the Guru : —"
+    },
+    {
+      "find": "Rag Gujaki",
+      "replace": "Rag Gujari"
+    }
+  ]
+}

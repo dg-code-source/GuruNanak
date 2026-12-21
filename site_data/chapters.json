@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T14:37:51Z",
+  "generated_at": "2026-12-21T18:37:07Z",
   "title": "The Sikh Religion, Vol. 1 — Guru Nanak",
   "author": "Max Arthur Macauliffe (1909)",
   "stats": {
     "chapters": 57,
-    "hymns": 756,
-    "sure_items": 4129,
+    "hymns": 817,
+    "sure_items": 4190,
     "total_items": 5789,
-    "glossary_words": 7419
+    "glossary_words": 7442
   },
   "chapters": [
     {
@@ -27,8 +27,8 @@
       "section_title": "Introduction",
       "title": "Introduction — Chapter 1",
       "items": 56,
-      "sure": 6,
-      "hymns": 3
+      "sure": 8,
+      "hymns": 5
     },
     {
       "id": "03_intro_ch02",
@@ -37,8 +37,8 @@
       "section_title": "Introduction",
       "title": "Introduction — Chapter 2",
       "items": 19,
-      "sure": 0,
-      "hymns": 0
+      "sure": 2,
+      "hymns": 2
     },
     {
       "id": "04_intro_ch03",
@@ -57,8 +57,8 @@
       "section_title": "Introduction",
       "title": "Introduction — Chapter 4",
       "items": 62,
-      "sure": 17,
-      "hymns": 1
+      "sure": 19,
+      "hymns": 3
     },
     {
       "id": "06_intro_ch05",
@@ -67,8 +67,8 @@
       "section_title": "Introduction",
       "title": "Introduction — Chapter 5",
       "items": 47,
-      "sure": 3,
-      "hymns": 2
+      "sure": 5,
+      "hymns": 4
     },
     {
       "id": "07_intro_ch06",
@@ -267,8 +267,8 @@
       "section_title": "Japji",
       "title": "Japji",
       "items": 409,
-      "sure": 369,
-      "hymns": 53
+      "sure": 401,
+      "hymns": 85
     },
     {
       "id": "27_asa_ki_war",
@@ -277,8 +277,8 @@
       "section_title": "Asa ki War",
       "title": "Asa ki War",
       "items": 505,
-      "sure": 489,
-      "hymns": 87
+      "sure": 494,
+      "hymns": 92
     },
     {
       "id": "28_rahiras",
@@ -287,8 +287,8 @@
       "section_title": "Rahiras",
       "title": "Rahiras",
       "items": 126,
-      "sure": 120,
-      "hymns": 11
+      "sure": 121,
+      "hymns": 12
     },
     {
       "id": "29_sohila",
@@ -297,8 +297,8 @@
       "section_title": "Sohila",
       "title": "Sohila",
       "items": 42,
-      "sure": 41,
-      "hymns": 5
+      "sure": 42,
+      "hymns": 6
     },
     {
       "id": "30_hymns_sri_rag",
@@ -307,8 +307,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Sri Rag",
       "items": 297,
-      "sure": 272,
-      "hymns": 27
+      "sure": 273,
+      "hymns": 28
     },
     {
       "id": "31_hymns_sri_rag_ki_war",
@@ -327,8 +327,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Majh (ki war)",
       "items": 339,
-      "sure": 220,
-      "hymns": 62
+      "sure": 221,
+      "hymns": 63
     },
     {
       "id": "33_hymns_gauri_ashtapadi",
@@ -347,8 +347,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Gauri (chhant)",
       "items": 209,
-      "sure": 55,
-      "hymns": 21
+      "sure": 56,
+      "hymns": 22
     },
     {
       "id": "35_hymns_asa_ashtapadi",
@@ -357,8 +357,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Asa (ashtapadi)",
       "items": 149,
-      "sure": 138,
-      "hymns": 16
+      "sure": 139,
+      "hymns": 17
     },
     {
       "id": "36_hymns_asa_chhant",
@@ -367,8 +367,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Asa (chhant)",
       "items": 60,
-      "sure": 19,
-      "hymns": 15
+      "sure": 21,
+      "hymns": 17
     },
     {
       "id": "37_hymns_gujari_ashtapadi",
@@ -377,8 +377,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Gujari (ashtapadi)",
       "items": 45,
-      "sure": 22,
-      "hymns": 5
+      "sure": 23,
+      "hymns": 6
     },
     {
       "id": "38_hymns_wadhans_chhant",
@@ -417,8 +417,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Sorath (ashtapadi)",
       "items": 117,
-      "sure": 67,
-      "hymns": 10
+      "sure": 68,
+      "hymns": 11
     },
     {
       "id": "42_hymns_dhanasari_asiitapadi",
@@ -467,8 +467,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Suhi (ki war)",
       "items": 77,
-      "sure": 46,
-      "hymns": 19
+      "sure": 47,
+      "hymns": 20
     },
     {
       "id": "47_hymns_ramkali",
@@ -527,8 +527,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Sarang (ki war)",
       "items": 64,
-      "sure": 53,
-      "hymns": 18
+      "sure": 54,
+      "hymns": 19
     },
     {
       "id": "53_hymns_malar_ashtapadi",
@@ -547,8 +547,8 @@
       "section_title": "Hymns of Guru Nanak (by Rag)",
       "title": "Hymns of Guru Nanak (by Rag) — Malar (ki war)",
       "items": 37,
-      "sure": 25,
-      "hymns": 8
+      "sure": 26,
+      "hymns": 9
     },
     {
       "id": "55_hymns_prabhati_ashtapadi",
@@ -567,8 +567,8 @@
       "section_title": "Additional Sloks",
       "title": "Additional Sloks",
       "items": 67,
-      "sure": 51,
-      "hymns": 13
+      "sure": 54,
+      "hymns": 16
     },
     {
       "id": "57_colophon",
