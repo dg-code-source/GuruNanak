@@ -5,21 +5,21 @@ Generated: 2026-12-20T13:26:15Z
 ## Headline
 
 - items extracted: **5789** (matchable: 5771)
-- items linked to SGGS: **4758** (82.4% of matchable)
-- items linked to other sources: **226**
-- located overall: **4984** (86.4% of matchable)
+- items linked to SGGS: **4620** (80.1% of matchable)
+- items linked to other sources: **356**
+- located overall: **4976** (86.2% of matchable)
 - external quotes (excluded): **18**
-- unresolved (not_located + ambiguous): **787**
+- unresolved (not_located + ambiguous): **795**
 
 ## Status distribution
 
 | status | items | % |
 |---|---|---|
-| matched_full | 4034 | 69.7% |
-| matched_partial | 665 | 11.5% |
-| not_located | 669 | 11.6% |
+| matched_full | 4050 | 70.0% |
+| matched_partial | 511 | 8.8% |
+| not_located | 677 | 11.7% |
 | ambiguous | 118 | 2.0% |
-| other_source | 226 | 3.9% |
+| other_source | 356 | 6.1% |
 | matched_duplicate | 59 | 1.0% |
 | external_quote | 18 | 0.3% |
 
@@ -36,7 +36,7 @@ Generated: 2026-12-20T13:26:15Z
 | section | items | matched_full | matched_partial | matched_duplicate | other_source | ambiguous | not_located | external_quote |
 |---|---|---|---|---|---|---|---|---|
 | intro | 272 | 26 | 46 | 0 | 0 | 39 | 155 | 6 |
-| life | 2167 | 1339 | 211 | 56 | 226 | 0 | 323 | 12 |
+| life | 2167 | 1355 | 57 | 56 | 356 | 0 | 331 | 12 |
 | japji | 409 | 368 | 27 | 1 | 0 | 7 | 6 | 0 |
 | asa_ki_war | 505 | 489 | 5 | 0 | 0 | 2 | 9 | 0 |
 | rahiras | 126 | 119 | 2 | 1 | 0 | 0 | 4 | 0 |
@@ -113,9 +113,14 @@ Generated: 2026-12-20T13:26:15Z
 
 | source | items |
 |---|---|
-| Janamsakhi tradition (extra-canonical) | 213 |
+| Janamsakhi (Puratan / B40) | 111 |
+| Janamsakhi (Puratan / Mani Singh) | 81 |
+| Janamsakhi (Mani Singh / Bala) | 56 |
+| Janamsakhi (B40 / Mani Singh) | 44 |
+| Janamsakhi (Puratan / Bala) | 26 |
+| Janamsakhi (Makkay di Gosht) | 18 |
 | Vaaran Bhai Gurdas Ji | 12 |
-| Attributed to Bhagat Kabir (Janamsakhi Mecca episode) | 1 |
+| Janamsakhi / Pransangali tradition | 8 |
 
 ## Method mix
 

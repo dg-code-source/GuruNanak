@@ -1192,6 +1192,74 @@
     {
       "find": "saturnalia. spectacle.",
       "replace": "saturnalia."
+    },
+    {
+      "find": "need of no une.",
+      "replace": "need of no one."
+    },
+    {
+      "find": "effaceth him.self,",
+      "replace": "effaceth himself,"
+    },
+    {
+      "find": "superiors of J ogis ;",
+      "replace": "superiors of Jogis ;"
+    },
+    {
+      "find": "rem ember eth the truth",
+      "replace": "remembereth the truth"
+    },
+    {
+      "find": "alto gether useless.",
+      "replace": "altogether useless."
+    },
+    {
+      "find": "Ho who looketh for human",
+      "replace": "He who looketh for human"
+    },
+    {
+      "find": "recognize Thp mansion,’",
+      "replace": "recognize Thy mansion,’"
+    },
+    {
+      "find": "the prohlem of the two ways.",
+      "replace": "the problem of the two ways."
+    },
+    {
+      "find": "cherisheth fioliness,",
+      "replace": "cherisheth holiness,"
+    },
+    {
+      "find": "repeateth rio spell",
+      "replace": "repeateth no spell"
+    },
+    {
+      "find": "it woxild be spoiled",
+      "replace": "it would be spoiled"
+    },
+    {
+      "find": "i 62 Where the cat",
+      "replace": "Where the cat"
+    },
+    {
+      "find": "rise higher han Shiv.",
+      "replace": "rise higher than Shiv."
+    },
+    {
+      "find": "carrieth a wallet, a staffs",
+      "replace": "carrieth a wallet, a staff"
+    },
+    {
+      "find": "in thy heifift,",
+      "replace": "in thy heart,"
+    },
+    {
+      "find": "honestly shah depart",
+      "replace": "honestly shall depart"
+    },
+    {
+      "find": "■ Why should we worship",
+      "replace": "Why should we worship"
     }
   ]
 }

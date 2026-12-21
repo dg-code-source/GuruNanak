@@ -4,10 +4,10 @@
   "author": "Max Arthur Macauliffe (1909)",
   "stats": {
     "chapters": 57,
-    "hymns": 719,
-    "sure_items": 4093,
+    "hymns": 735,
+    "sure_items": 4109,
     "total_items": 5789,
-    "glossary_words": 7389
+    "glossary_words": 7398
   },
   "chapters": [
     {
@@ -97,8 +97,8 @@
       "section_title": "Life of Guru Nanak",
       "title": "Life of Guru Nanak — Chapter 1",
       "items": 156,
-      "sure": 80,
-      "hymns": 5
+      "sure": 83,
+      "hymns": 8
     },
     {
       "id": "10_life_ch02",
@@ -107,8 +107,8 @@
       "section_title": "Life of Guru Nanak",
       "title": "Life of Guru Nanak — Chapter 2",
       "items": 180,
-      "sure": 133,
-      "hymns": 33
+      "sure": 136,
+      "hymns": 36
     },
     {
       "id": "11_life_ch03",
@@ -117,8 +117,8 @@
       "section_title": "Life of Guru Nanak",
       "title": "Life of Guru Nanak — Chapter 3",
       "items": 122,
-      "sure": 73,
-      "hymns": 17
+      "sure": 74,
+      "hymns": 18
     },
     {
       "id": "12_life_ch04",
@@ -147,8 +147,8 @@
       "section_title": "Life of Guru Nanak",
       "title": "Life of Guru Nanak — Chapter 6",
       "items": 148,
-      "sure": 116,
-      "hymns": 15
+      "sure": 117,
+      "hymns": 16
     },
     {
       "id": "15_life_ch07",
@@ -167,8 +167,8 @@
       "section_title": "Life of Guru Nanak",
       "title": "Life of Guru Nanak — Chapter 8",
       "items": 78,
-      "sure": 58,
-      "hymns": 10
+      "sure": 59,
+      "hymns": 11
     },
     {
       "id": "17_life_ch09",
@@ -177,8 +177,8 @@
       "section_title": "Life of Guru Nanak",
       "title": "Life of Guru Nanak — Chapter 9",
       "items": 274,
-      "sure": 194,
-      "hymns": 25
+      "sure": 196,
+      "hymns": 27
     },
     {
       "id": "18_life_ch10",
@@ -217,8 +217,8 @@
       "section_title": "Life of Guru Nanak",
       "title": "Life of Guru Nanak — Chapter 13",
       "items": 120,
-      "sure": 32,
-      "hymns": 10
+      "sure": 34,
+      "hymns": 12
     },
     {
       "id": "22_life_ch14",
@@ -227,8 +227,8 @@
       "section_title": "Life of Guru Nanak",
       "title": "Life of Guru Nanak — Chapter 14",
       "items": 122,
-      "sure": 107,
-      "hymns": 13
+      "sure": 109,
+      "hymns": 15
     },
     {
       "id": "23_life_ch15",
@@ -237,8 +237,8 @@
       "section_title": "Life of Guru Nanak",
       "title": "Life of Guru Nanak — Chapter 15",
       "items": 89,
-      "sure": 41,
-      "hymns": 7
+      "sure": 42,
+      "hymns": 8
     },
     {
       "id": "24_life_ch16",
