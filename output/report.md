@@ -1,25 +1,25 @@
 # The Sikh Religion, Vol. 1 — SGGS linking report
 
-Generated: 2026-12-21T13:54:20Z
+Generated: 2026-12-21T14:02:10Z
 
 ## Headline
 
 - items extracted: **5789** (matchable: 5771)
-- items linked to SGGS: **4615** (80.0% of matchable)
-- items linked to other sources: **361**
-- located overall: **4976** (86.2% of matchable)
+- items linked to SGGS: **4624** (80.1% of matchable)
+- items linked to other sources: **353**
+- located overall: **4977** (86.2% of matchable)
 - external quotes (excluded): **18**
-- unresolved (not_located + ambiguous): **795**
+- unresolved (not_located + ambiguous): **794**
 
 ## Status distribution
 
 | status | items | % |
 |---|---|---|
-| matched_full | 4045 | 69.9% |
-| matched_partial | 511 | 8.8% |
-| not_located | 677 | 11.7% |
+| matched_full | 4057 | 70.1% |
+| matched_partial | 508 | 8.8% |
+| not_located | 676 | 11.7% |
 | ambiguous | 118 | 2.0% |
-| other_source | 361 | 6.2% |
+| other_source | 353 | 6.1% |
 | matched_duplicate | 59 | 1.0% |
 | external_quote | 18 | 0.3% |
 
@@ -27,8 +27,8 @@ Generated: 2026-12-21T13:54:20Z
 
 | confidence | items |
 |---|---|
-| high | 3523 |
-| medium | 1779 |
+| high | 3534 |
+| medium | 1768 |
 | low | 487 |
 
 ## By section
@@ -36,7 +36,7 @@ Generated: 2026-12-21T13:54:20Z
 | section | items | matched_full | matched_partial | matched_duplicate | other_source | ambiguous | not_located | external_quote |
 |---|---|---|---|---|---|---|---|---|
 | intro | 272 | 26 | 46 | 0 | 0 | 39 | 155 | 6 |
-| life | 2167 | 1350 | 57 | 56 | 361 | 0 | 331 | 12 |
+| life | 2167 | 1362 | 54 | 56 | 353 | 0 | 330 | 12 |
 | japji | 409 | 368 | 27 | 1 | 0 | 7 | 6 | 0 |
 | asa_ki_war | 505 | 489 | 5 | 0 | 0 | 2 | 9 | 0 |
 | rahiras | 126 | 119 | 2 | 1 | 0 | 0 | 4 | 0 |
@@ -48,7 +48,7 @@ Generated: 2026-12-21T13:54:20Z
 
 | writer | items |
 |---|---|
-| Guru Nanak Dev Ji (Mahalla 1) | 4117 |
+| Guru Nanak Dev Ji (Mahalla 1) | 4126 |
 | Guru Arjan Dev Ji (Mahalla 5) | 190 |
 | Guru Ramdas Ji (Mahalla 4) | 89 |
 | Guru Amardas Ji (Mahalla 3) | 79 |
@@ -66,22 +66,22 @@ Generated: 2026-12-21T13:54:20Z
 
 | rag | items |
 |---|---|
-| Raag Aasaa | 1049 |
-| Siree Raag | 501 |
+| Raag Aasaa | 1053 |
+| Siree Raag | 503 |
 | Jap | 382 |
-| Raag Gauree | 355 |
+| Raag Gauree | 354 |
 | Raag Raamkalee | 337 |
-| Raag Maaroo | 312 |
+| Raag Maaroo | 313 |
 | Raag Maajh | 306 |
-| Raag Soohee | 219 |
+| Raag Soohee | 220 |
 | Raag Malaar | 139 |
-| Raag Tukhaari | 119 |
+| Raag Tukhaari | 120 |
 | Raag Vadhans | 118 |
 | Raag Sorath | 102 |
 | So Dar | 91 |
 | Raag Tilang | 85 |
 | Raag Dhanaasree | 66 |
-| Raag Saarang | 61 |
+| Raag Saarang | 62 |
 | Sohila | 61 |
 | Raag Basant | 58 |
 | Salok Vaaran Thay Vadheek | 55 |
@@ -107,14 +107,14 @@ Generated: 2026-12-21T13:54:20Z
 
 | source | items |
 |---|---|
-| Janamsakhi (Puratan / B40) | 111 |
-| Janamsakhi (Puratan / Mani Singh) | 86 |
+| Janamsakhi (Puratan / B40) | 110 |
+| Janamsakhi (Puratan / Mani Singh) | 83 |
 | Janamsakhi (Mani Singh / Bala) | 56 |
 | Janamsakhi (B40 / Mani Singh) | 44 |
-| Janamsakhi (Puratan / Bala) | 26 |
+| Janamsakhi (Puratan / Bala) | 23 |
 | Janamsakhi (Makkay di Gosht) | 18 |
 | Vaaran Bhai Gurdas Ji | 12 |
-| Janamsakhi / Pransangali tradition | 8 |
+| Janamsakhi / Pransangali tradition | 7 |
 
 ## Method mix
 
@@ -122,8 +122,8 @@ Generated: 2026-12-21T13:54:20Z
 |---|---|
 | p3a:order_dp | 2632 |
 | p3b:coherence | 1227 |
-| p3b:fuzzy | 741 |
-| human | 605 |
+| p3b:fuzzy | 738 |
+| human | 608 |
 | p3b:heading_excluded | 304 |
 | p3b:order_gap | 123 |
 | p3b:duplicate | 59 |

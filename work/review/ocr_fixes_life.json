@@ -1280,6 +1280,14 @@
     {
       "find": "tear thy coat, NSnak, and why wear a blanket ?",
       "replace": "tear thy coat, Nanak, and why wear a blanket ?"
+    },
+    {
+      "find": "dealers of the true Name, and chou shalt gladly",
+      "replace": "dealers of the true Name, and thou shalt gladly"
+    },
+    {
+      "find": ". * I know that Thou art not distant",
+      "replace": "I know that Thou art not distant"
     }
   ]
 }
