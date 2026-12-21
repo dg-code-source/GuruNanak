@@ -348,7 +348,18 @@
         if (b.t === "s") {
           root.appendChild(el("h2", { class: "rag-heading", text: b.x }));
         } else if (b.t === "p") {
-          root.appendChild(el("p", { class: "prose", text: b.x }));
+          if (b.src && b.src.label) {
+            const kind = b.src.kind === "ext" ? "ext" : b.src.kind === "note" ? "note" : "other";
+            const badgeText = b.src.ref ? `${b.src.label} · ${b.src.ref}` : b.src.label;
+            root.appendChild(
+              el("div", { class: `sourced-block sourced-${kind}` }, [
+                el("div", { class: "source-badge", text: badgeText }),
+                el("p", { class: "prose", text: b.x }),
+              ])
+            );
+          } else {
+            root.appendChild(el("p", { class: "prose", text: b.x }));
+          }
         } else if (b.t === "h") {
           const card = buildHymnCard(b, gl, bi);
           if (highlightBlockIdx !== null && bi === highlightBlockIdx) {

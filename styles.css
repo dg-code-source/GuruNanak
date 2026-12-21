@@ -440,6 +440,31 @@ body.sidebar-collapsed .sidebar { width: 0; border-right: none; }
   color: var(--text);
 }
 
+/* Sourced extra-canonical / external quote / footnote blocks */
+.sourced-block {
+  margin: 0.7rem 0 0.95rem;
+  padding: 0.55rem 0.95rem 0.6rem;
+  border-left: 3px solid var(--border);
+  border-radius: 0 8px 8px 0;
+  background: var(--surface-alt);
+}
+.sourced-block.sourced-other { border-left-color: #8b6f47; }
+.sourced-block.sourced-ext { border-left-color: #5b6e8c; }
+.sourced-block.sourced-note { border-left-color: var(--text-muted); opacity: 0.92; }
+.source-badge {
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 0.25rem;
+}
+.sourced-block .prose {
+  margin: 0;
+  font-size: calc(0.97rem * var(--read-scale));
+}
+
 /* Unified Hymn Block */
 .hymn-card {
   margin: 1.35rem 0 1.65rem;

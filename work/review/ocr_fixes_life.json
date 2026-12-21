@@ -1752,6 +1752,18 @@
     {
       "find": "define manmukh harm more particularly",
       "replace": "define manmukh karm more particularly"
+    },
+    {
+      "find": "if she-have good intentions",
+      "replace": "if she have good intentions"
+    },
+    {
+      "find": "the demons darkness, nd men passion",
+      "replace": "the demons darkness, and men passion"
+    },
+    {
+      "find": "‘ I have not met Thee, 0 Lord.’ *",
+      "replace": "‘ I have not met Thee, O Lord.’"
     }
   ]
 }
